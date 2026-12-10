@@ -6,5 +6,5 @@ CXX_DEFINES =
 
 CXX_INCLUDES = -I/home/zoe/addis-ch/include
 
-CXX_FLAGS = -g -Wall -Wextra -Wpedantic -Werror
+CXX_FLAGS = -O3 -DNDEBUG -Wall -Wextra -Wpedantic -O3 -march=native
 

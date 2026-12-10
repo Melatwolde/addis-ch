@@ -1,5 +1,5 @@
 {
-  "tests": 5,
+  "tests": 7,
   "name": "AllTests",
   "testsuites": [
     {
@@ -36,6 +36,22 @@
           "name": "BidirectionalMatchesOneToAllOnRandomDirectedGraphs",
           "file": "\/home\/zoe\/addis-ch\/tests\/test_dijkstra.cpp",
           "line": 70
+        }
+      ]
+    },
+    {
+      "name": "AStarTest",
+      "tests": 2,
+      "testsuite": [
+        {
+          "name": "FindsTheSameShortestDistanceAndPathCostAsDijkstra",
+          "file": "\/home\/zoe\/addis-ch\/tests\/test_astar.cpp",
+          "line": 11
+        },
+        {
+          "name": "MatchesDijkstraOnRandomDirectedGeographicGraphs",
+          "file": "\/home\/zoe\/addis-ch\/tests\/test_astar.cpp",
+          "line": 29
         }
       ]
     }

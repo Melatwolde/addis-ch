@@ -1,10 +1,10 @@
-Start testing: Dec 11 01:56 EAT
+Start testing: Dec 11 02:17 EAT
 ----------------------------------------------------------
-1/5 Testing: GraphTest.FinalizeProducesContiguousForwardAndReverseCsr
-1/5 Test: GraphTest.FinalizeProducesContiguousForwardAndReverseCsr
+1/7 Testing: GraphTest.FinalizeProducesContiguousForwardAndReverseCsr
+1/7 Test: GraphTest.FinalizeProducesContiguousForwardAndReverseCsr
 Command: "/home/zoe/addis-ch/build-debug/addis_ch_tests" "--gtest_filter=GraphTest.FinalizeProducesContiguousForwardAndReverseCsr" "--gtest_also_run_disabled_tests"
 Directory: /home/zoe/addis-ch/build-debug
-"GraphTest.FinalizeProducesContiguousForwardAndReverseCsr" start time: Dec 11 01:56 EAT
+"GraphTest.FinalizeProducesContiguousForwardAndReverseCsr" start time: Dec 11 02:17 EAT
 Output:
 ----------------------------------------------------------
 Running main() from /home/zoe/addis-ch/build-debug/_deps/googletest-src/googletest/src/gtest_main.cc
@@ -23,15 +23,15 @@ Note: Google Test filter = GraphTest.FinalizeProducesContiguousForwardAndReverse
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"GraphTest.FinalizeProducesContiguousForwardAndReverseCsr" end time: Dec 11 01:56 EAT
+"GraphTest.FinalizeProducesContiguousForwardAndReverseCsr" end time: Dec 11 02:17 EAT
 "GraphTest.FinalizeProducesContiguousForwardAndReverseCsr" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-2/5 Testing: GraphTest.UndirectedConstructionStagesBothDirections
-2/5 Test: GraphTest.UndirectedConstructionStagesBothDirections
+2/7 Testing: GraphTest.UndirectedConstructionStagesBothDirections
+2/7 Test: GraphTest.UndirectedConstructionStagesBothDirections
 Command: "/home/zoe/addis-ch/build-debug/addis_ch_tests" "--gtest_filter=GraphTest.UndirectedConstructionStagesBothDirections" "--gtest_also_run_disabled_tests"
 Directory: /home/zoe/addis-ch/build-debug
-"GraphTest.UndirectedConstructionStagesBothDirections" start time: Dec 11 01:56 EAT
+"GraphTest.UndirectedConstructionStagesBothDirections" start time: Dec 11 02:17 EAT
 Output:
 ----------------------------------------------------------
 Running main() from /home/zoe/addis-ch/build-debug/_deps/googletest-src/googletest/src/gtest_main.cc
@@ -47,18 +47,18 @@ Note: Google Test filter = GraphTest.UndirectedConstructionStagesBothDirections
 [==========] 1 test from 1 test suite ran. (0 ms total)
 [  PASSED  ] 1 test.
 <end of output>
-Test time =   0.01 sec
+Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"GraphTest.UndirectedConstructionStagesBothDirections" end time: Dec 11 01:56 EAT
+"GraphTest.UndirectedConstructionStagesBothDirections" end time: Dec 11 02:17 EAT
 "GraphTest.UndirectedConstructionStagesBothDirections" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-3/5 Testing: DijkstraTest.FindsKnownShortestPathAndReconstructsIt
-3/5 Test: DijkstraTest.FindsKnownShortestPathAndReconstructsIt
+3/7 Testing: DijkstraTest.FindsKnownShortestPathAndReconstructsIt
+3/7 Test: DijkstraTest.FindsKnownShortestPathAndReconstructsIt
 Command: "/home/zoe/addis-ch/build-debug/addis_ch_tests" "--gtest_filter=DijkstraTest.FindsKnownShortestPathAndReconstructsIt" "--gtest_also_run_disabled_tests"
 Directory: /home/zoe/addis-ch/build-debug
-"DijkstraTest.FindsKnownShortestPathAndReconstructsIt" start time: Dec 11 01:56 EAT
+"DijkstraTest.FindsKnownShortestPathAndReconstructsIt" start time: Dec 11 02:17 EAT
 Output:
 ----------------------------------------------------------
 Running main() from /home/zoe/addis-ch/build-debug/_deps/googletest-src/googletest/src/gtest_main.cc
@@ -74,18 +74,18 @@ Note: Google Test filter = DijkstraTest.FindsKnownShortestPathAndReconstructsIt
 [==========] 1 test from 1 test suite ran. (0 ms total)
 [  PASSED  ] 1 test.
 <end of output>
-Test time =   0.01 sec
+Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"DijkstraTest.FindsKnownShortestPathAndReconstructsIt" end time: Dec 11 01:56 EAT
+"DijkstraTest.FindsKnownShortestPathAndReconstructsIt" end time: Dec 11 02:17 EAT
 "DijkstraTest.FindsKnownShortestPathAndReconstructsIt" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-4/5 Testing: DijkstraTest.ReportsUnreachableTarget
-4/5 Test: DijkstraTest.ReportsUnreachableTarget
+4/7 Testing: DijkstraTest.ReportsUnreachableTarget
+4/7 Test: DijkstraTest.ReportsUnreachableTarget
 Command: "/home/zoe/addis-ch/build-debug/addis_ch_tests" "--gtest_filter=DijkstraTest.ReportsUnreachableTarget" "--gtest_also_run_disabled_tests"
 Directory: /home/zoe/addis-ch/build-debug
-"DijkstraTest.ReportsUnreachableTarget" start time: Dec 11 01:56 EAT
+"DijkstraTest.ReportsUnreachableTarget" start time: Dec 11 02:17 EAT
 Output:
 ----------------------------------------------------------
 Running main() from /home/zoe/addis-ch/build-debug/_deps/googletest-src/googletest/src/gtest_main.cc
@@ -101,18 +101,18 @@ Note: Google Test filter = DijkstraTest.ReportsUnreachableTarget
 [==========] 1 test from 1 test suite ran. (0 ms total)
 [  PASSED  ] 1 test.
 <end of output>
-Test time =   0.01 sec
+Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"DijkstraTest.ReportsUnreachableTarget" end time: Dec 11 01:56 EAT
+"DijkstraTest.ReportsUnreachableTarget" end time: Dec 11 02:17 EAT
 "DijkstraTest.ReportsUnreachableTarget" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-5/5 Testing: DijkstraTest.BidirectionalMatchesOneToAllOnRandomDirectedGraphs
-5/5 Test: DijkstraTest.BidirectionalMatchesOneToAllOnRandomDirectedGraphs
+5/7 Testing: DijkstraTest.BidirectionalMatchesOneToAllOnRandomDirectedGraphs
+5/7 Test: DijkstraTest.BidirectionalMatchesOneToAllOnRandomDirectedGraphs
 Command: "/home/zoe/addis-ch/build-debug/addis_ch_tests" "--gtest_filter=DijkstraTest.BidirectionalMatchesOneToAllOnRandomDirectedGraphs" "--gtest_also_run_disabled_tests"
 Directory: /home/zoe/addis-ch/build-debug
-"DijkstraTest.BidirectionalMatchesOneToAllOnRandomDirectedGraphs" start time: Dec 11 01:56 EAT
+"DijkstraTest.BidirectionalMatchesOneToAllOnRandomDirectedGraphs" start time: Dec 11 02:17 EAT
 Output:
 ----------------------------------------------------------
 Running main() from /home/zoe/addis-ch/build-debug/_deps/googletest-src/googletest/src/gtest_main.cc
@@ -121,18 +121,72 @@ Note: Google Test filter = DijkstraTest.BidirectionalMatchesOneToAllOnRandomDire
 [----------] Global test environment set-up.
 [----------] 1 test from DijkstraTest
 [ RUN      ] DijkstraTest.BidirectionalMatchesOneToAllOnRandomDirectedGraphs
-[       OK ] DijkstraTest.BidirectionalMatchesOneToAllOnRandomDirectedGraphs (32 ms)
-[----------] 1 test from DijkstraTest (32 ms total)
+[       OK ] DijkstraTest.BidirectionalMatchesOneToAllOnRandomDirectedGraphs (18 ms)
+[----------] 1 test from DijkstraTest (18 ms total)
 
 [----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (32 ms total)
+[==========] 1 test from 1 test suite ran. (18 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Passed.
+"DijkstraTest.BidirectionalMatchesOneToAllOnRandomDirectedGraphs" end time: Dec 11 02:17 EAT
+"DijkstraTest.BidirectionalMatchesOneToAllOnRandomDirectedGraphs" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/7 Testing: AStarTest.FindsTheSameShortestDistanceAndPathCostAsDijkstra
+6/7 Test: AStarTest.FindsTheSameShortestDistanceAndPathCostAsDijkstra
+Command: "/home/zoe/addis-ch/build-debug/addis_ch_tests" "--gtest_filter=AStarTest.FindsTheSameShortestDistanceAndPathCostAsDijkstra" "--gtest_also_run_disabled_tests"
+Directory: /home/zoe/addis-ch/build-debug
+"AStarTest.FindsTheSameShortestDistanceAndPathCostAsDijkstra" start time: Dec 11 02:17 EAT
+Output:
+----------------------------------------------------------
+Running main() from /home/zoe/addis-ch/build-debug/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = AStarTest.FindsTheSameShortestDistanceAndPathCostAsDijkstra
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AStarTest
+[ RUN      ] AStarTest.FindsTheSameShortestDistanceAndPathCostAsDijkstra
+[       OK ] AStarTest.FindsTheSameShortestDistanceAndPathCostAsDijkstra (0 ms)
+[----------] 1 test from AStarTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"AStarTest.FindsTheSameShortestDistanceAndPathCostAsDijkstra" end time: Dec 11 02:17 EAT
+"AStarTest.FindsTheSameShortestDistanceAndPathCostAsDijkstra" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/7 Testing: AStarTest.MatchesDijkstraOnRandomDirectedGeographicGraphs
+7/7 Test: AStarTest.MatchesDijkstraOnRandomDirectedGeographicGraphs
+Command: "/home/zoe/addis-ch/build-debug/addis_ch_tests" "--gtest_filter=AStarTest.MatchesDijkstraOnRandomDirectedGeographicGraphs" "--gtest_also_run_disabled_tests"
+Directory: /home/zoe/addis-ch/build-debug
+"AStarTest.MatchesDijkstraOnRandomDirectedGeographicGraphs" start time: Dec 11 02:17 EAT
+Output:
+----------------------------------------------------------
+Running main() from /home/zoe/addis-ch/build-debug/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = AStarTest.MatchesDijkstraOnRandomDirectedGeographicGraphs
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from AStarTest
+[ RUN      ] AStarTest.MatchesDijkstraOnRandomDirectedGeographicGraphs
+[       OK ] AStarTest.MatchesDijkstraOnRandomDirectedGeographicGraphs (41 ms)
+[----------] 1 test from AStarTest (41 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (41 ms total)
 [  PASSED  ] 1 test.
 <end of output>
 Test time =   0.04 sec
 ----------------------------------------------------------
 Test Passed.
-"DijkstraTest.BidirectionalMatchesOneToAllOnRandomDirectedGraphs" end time: Dec 11 01:56 EAT
-"DijkstraTest.BidirectionalMatchesOneToAllOnRandomDirectedGraphs" time elapsed: 00:00:00
+"AStarTest.MatchesDijkstraOnRandomDirectedGeographicGraphs" end time: Dec 11 02:17 EAT
+"AStarTest.MatchesDijkstraOnRandomDirectedGeographicGraphs" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-End testing: Dec 11 01:56 EAT
+End testing: Dec 11 02:17 EAT

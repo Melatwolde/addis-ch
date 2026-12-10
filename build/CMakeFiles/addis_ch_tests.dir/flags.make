@@ -6,5 +6,5 @@ CXX_DEFINES =
 
 CXX_INCLUDES = -I/home/zoe/addis-ch/include -isystem /home/zoe/addis-ch/build/_deps/googletest-src/googletest/include -isystem /home/zoe/addis-ch/build/_deps/googletest-src/googletest
 
-CXX_FLAGS = -g -Werror
+CXX_FLAGS = -O3 -DNDEBUG
 

@@ -1,4 +1,6 @@
 file(REMOVE_RECURSE
+  "CMakeFiles/addis_ch.dir/src/astar.cpp.o"
+  "CMakeFiles/addis_ch.dir/src/astar.cpp.o.d"
   "CMakeFiles/addis_ch.dir/src/dijkstra.cpp.o"
   "CMakeFiles/addis_ch.dir/src/dijkstra.cpp.o.d"
   "CMakeFiles/addis_ch.dir/src/graph.cpp.o"

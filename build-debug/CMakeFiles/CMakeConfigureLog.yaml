@@ -2964,3 +2964,75 @@ events:
         
       exitCode: 0
 ...
+
+---
+events:
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake-4.4/Modules/CTest.cmake:171 (find_program)"
+      - "CMakeLists.txt:40 (include)"
+    mode: "program"
+    variable: "GITCOMMAND"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "git"
+    candidate_directories:
+      - "/home/zoe/.opencode/bin/"
+      - "/home/zoe/.codex/tmp/arg0-linux/codex-arg0nr7GCh/"
+      - "/app/bin/"
+      - "/usr/bin/"
+      - "/home/zoe/.var/app/com.visualstudio.code/data/node_modules/bin/"
+      - "/home/zoe/.var/app/com.visualstudio.code/data/vscode/extensions/openai.chatgpt-26.1204.51411-linux-x64/bin/linux-x86_64/"
+      - "/usr/local/bin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/"
+      - "/usr/bin/"
+      - "/usr/sbin/"
+      - "/usr/"
+      - "/bin/"
+      - "/sbin/"
+      - "/usr/X11R6/bin/"
+      - "/usr/X11R6/sbin/"
+      - "/usr/X11R6/"
+      - "/usr/pkg/bin/"
+      - "/usr/pkg/sbin/"
+      - "/usr/pkg/"
+      - "/opt/bin/"
+      - "/opt/sbin/"
+      - "/opt/"
+    searched_directories:
+      - "/home/zoe/.opencode/bin/git"
+      - "/home/zoe/.codex/tmp/arg0-linux/codex-arg0nr7GCh/git"
+      - "/app/bin/git"
+    found: "/usr/bin/git"
+    search_context:
+      ENV{PATH}:
+        - "/home/zoe/.opencode/bin"
+        - "/home/zoe/.opencode/bin"
+        - "/home/zoe/.codex/tmp/arg0-linux/codex-arg0nr7GCh"
+        - "/app/bin"
+        - "/app/bin"
+        - "/app/bin"
+        - "/usr/bin"
+        - "/home/zoe/.var/app/com.visualstudio.code/data/node_modules/bin"
+        - "/home/zoe/.var/app/com.visualstudio.code/data/vscode/extensions/openai.chatgpt-26.1204.51411-linux-x64/bin/linux-x86_64"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+...

@@ -43,4 +43,22 @@ set_tests_properties([=[DijkstraTest.BidirectionalMatchesOneToAllOnRandomDirecte
     SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==]
     
 )
-set(addis_ch_tests_TESTS [==[GraphTest.FinalizeProducesContiguousForwardAndReverseCsr]==] [==[GraphTest.UndirectedConstructionStagesBothDirections]==] [==[DijkstraTest.FindsKnownShortestPathAndReconstructsIt]==] [==[DijkstraTest.ReportsUnreachableTarget]==] [==[DijkstraTest.BidirectionalMatchesOneToAllOnRandomDirectedGraphs]==])
+add_test([=[AStarTest.FindsTheSameShortestDistanceAndPathCostAsDijkstra]=]  /home/zoe/addis-ch/build/addis_ch_tests [==[--gtest_filter=AStarTest.FindsTheSameShortestDistanceAndPathCostAsDijkstra]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[AStarTest.FindsTheSameShortestDistanceAndPathCostAsDijkstra]=]
+  PROPERTIES
+    
+    DEF_SOURCE_LINE [==[/home/zoe/addis-ch/tests/test_astar.cpp:11]==]
+    WORKING_DIRECTORY [==[/home/zoe/addis-ch/build]==]
+    SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==]
+    
+)
+add_test([=[AStarTest.MatchesDijkstraOnRandomDirectedGeographicGraphs]=]  /home/zoe/addis-ch/build/addis_ch_tests [==[--gtest_filter=AStarTest.MatchesDijkstraOnRandomDirectedGeographicGraphs]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[AStarTest.MatchesDijkstraOnRandomDirectedGeographicGraphs]=]
+  PROPERTIES
+    
+    DEF_SOURCE_LINE [==[/home/zoe/addis-ch/tests/test_astar.cpp:29]==]
+    WORKING_DIRECTORY [==[/home/zoe/addis-ch/build]==]
+    SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==]
+    
+)
+set(addis_ch_tests_TESTS [==[GraphTest.FinalizeProducesContiguousForwardAndReverseCsr]==] [==[GraphTest.UndirectedConstructionStagesBothDirections]==] [==[DijkstraTest.FindsKnownShortestPathAndReconstructsIt]==] [==[DijkstraTest.ReportsUnreachableTarget]==] [==[DijkstraTest.BidirectionalMatchesOneToAllOnRandomDirectedGraphs]==] [==[AStarTest.FindsTheSameShortestDistanceAndPathCostAsDijkstra]==] [==[AStarTest.MatchesDijkstraOnRandomDirectedGeographicGraphs]==])

@@ -1,4 +1,5 @@
 /home/zoe/addis-ch/build/CMakeFiles/addis_ch.dir
+/home/zoe/addis-ch/build/CMakeFiles/addis_ch_benchmark.dir
 /home/zoe/addis-ch/build/CMakeFiles/Experimental.dir
 /home/zoe/addis-ch/build/CMakeFiles/Nightly.dir
 /home/zoe/addis-ch/build/CMakeFiles/Continuous.dir

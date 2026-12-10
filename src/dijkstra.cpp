@@ -84,6 +84,19 @@ void require_reverse_csr(const Graph& graph) {
     return path;
 }
 
+[[nodiscard]] std::vector<NodeId> reconstruct_parent_path(NodeId source, NodeId target,
+                                                           const std::vector<NodeId>& parent) {
+    std::vector<NodeId> path;
+    for (NodeId node = target;; node = parent[node]) {
+        path.push_back(node);
+        if (node == source) {
+            break;
+        }
+    }
+    std::reverse(path.begin(), path.end());
+    return path;
+}
+
 }  // namespace
 
 Weight DijkstraResult::distance_to(NodeId t) const {
@@ -129,6 +142,7 @@ DijkstraResult dijkstra(const Graph& g, NodeId source) {
     while (min_valid_key(heap, result.dist) != INF) {
         const HeapEntry current = heap.top();
         heap.pop();
+        ++result.settled_nodes;
         for (EdgeId edge = g.first_out[current.node]; edge < g.first_out[current.node + 1U]; ++edge) {
             const Weight edge_weight = g.weight[edge];
             if (!can_relax(current.distance, edge_weight)) {
@@ -146,12 +160,51 @@ DijkstraResult dijkstra(const Graph& g, NodeId source) {
     return result;
 }
 
+DijkstraQueryResult dijkstra_to_target(const Graph& g, NodeId source, NodeId target) {
+    validate_node(g, source);
+    validate_node(g, target);
+    if (source == target) {
+        return {0, {source}, 1};
+    }
+
+    const std::size_t count = g.node_count();
+    std::vector<Weight> distance(count, INF);
+    std::vector<NodeId> parent(count, INVALID_NODE);
+    MinHeap heap = make_heap(g);
+    distance[source] = 0;
+    parent[source] = source;
+    heap.push({0, source});
+
+    std::size_t settled_nodes = 0;
+    while (min_valid_key(heap, distance) != INF) {
+        const HeapEntry current = heap.top();
+        heap.pop();
+        ++settled_nodes;
+        if (current.node == target) {
+            return {current.distance, reconstruct_parent_path(source, target, parent), settled_nodes};
+        }
+        for (EdgeId edge = g.first_out[current.node]; edge < g.first_out[current.node + 1U]; ++edge) {
+            if (!can_relax(current.distance, g.weight[edge])) {
+                continue;
+            }
+            const NodeId next = g.head[edge];
+            const Weight candidate = static_cast<Weight>(current.distance + g.weight[edge]);
+            if (candidate < distance[next]) {
+                distance[next] = candidate;
+                parent[next] = current.node;
+                heap.push({candidate, next});
+            }
+        }
+    }
+    return {INF, {}, settled_nodes};
+}
+
 BidirectionalDijkstraResult bidirectional_dijkstra(const Graph& g, NodeId source, NodeId target) {
     validate_node(g, source);
     validate_node(g, target);
     require_reverse_csr(g);
     if (source == target) {
-        return {0, {source}};
+        return {0, {source}, 1};
     }
 
     const std::size_t count = g.node_count();
@@ -170,6 +223,7 @@ BidirectionalDijkstraResult bidirectional_dijkstra(const Graph& g, NodeId source
 
     Weight best = INF;
     NodeId meeting = INVALID_NODE;
+    std::size_t settled_nodes = 0;
     while (true) {
         const Weight forward_key = min_valid_key(forward, distance_forward);
         const Weight backward_key = min_valid_key(backward, distance_backward);
@@ -197,6 +251,7 @@ BidirectionalDijkstraResult bidirectional_dijkstra(const Graph& g, NodeId source
 
         const HeapEntry current = heap.top();
         heap.pop();
+        ++settled_nodes;
         if (other_distance[current.node] != INF &&
             current.distance < INF - other_distance[current.node]) {
             const Weight candidate = static_cast<Weight>(current.distance + other_distance[current.node]);
@@ -233,7 +288,8 @@ BidirectionalDijkstraResult bidirectional_dijkstra(const Graph& g, NodeId source
     if (best == INF) {
         return {};
     }
-    return {best, reconstruct_bidirectional_path(source, target, meeting, parent_forward, parent_backward)};
+    return {best, reconstruct_bidirectional_path(source, target, meeting, parent_forward, parent_backward),
+            settled_nodes};
 }
 
 }  // namespace addis_ch

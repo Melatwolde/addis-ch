@@ -1,6 +1,8 @@
-GraphTest.FinalizeProducesContiguousForwardAndReverseCsr 2 0.00214094
-GraphTest.UndirectedConstructionStagesBothDirections 2 0.00269017
-DijkstraTest.FindsKnownShortestPathAndReconstructsIt 2 0.00258809
-DijkstraTest.ReportsUnreachableTarget 2 0.00252948
-DijkstraTest.BidirectionalMatchesOneToAllOnRandomDirectedGraphs 1 0.0379271
+GraphTest.FinalizeProducesContiguousForwardAndReverseCsr 4 0.00105849
+GraphTest.UndirectedConstructionStagesBothDirections 4 0.000694889
+DijkstraTest.FindsKnownShortestPathAndReconstructsIt 4 0.000754036
+DijkstraTest.ReportsUnreachableTarget 4 0.00063367
+DijkstraTest.BidirectionalMatchesOneToAllOnRandomDirectedGraphs 3 0.00694665
+AStarTest.FindsTheSameShortestDistanceAndPathCostAsDijkstra 2 0.0019488
+AStarTest.MatchesDijkstraOnRandomDirectedGeographicGraphs 2 0.0222082
 ---

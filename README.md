@@ -24,3 +24,18 @@ second is `from_id to_id weight`. Lines beginning with `#` are comments.
 Node identifiers must be dense zero-based `uint32_t` values. The default loader
 adds the reverse direction for each listed edge; pass `false` to load a directed
 edge list.
+
+## Benchmarking
+
+Build `addis_ch_benchmark` and run it against the text format above:
+
+```sh
+./build/addis_ch_benchmark path/to/graph.txt 1000 1
+```
+
+The optional arguments are query count and random seed. The harness constructs
+one reproducible set of connected source/target pairs, excludes pair generation
+from measurements, verifies all algorithms return identical distances, then
+reports total, p50, p90, p99, and p99.9 latency plus mean settled nodes for
+target-directed Dijkstra, bidirectional Dijkstra, and A*. Add `--directed` to
+preserve the directions listed in the input file.

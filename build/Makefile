@@ -185,6 +185,19 @@ addis_ch/fast:
 .PHONY : addis_ch/fast
 
 #=============================================================================
+# Target rules for targets named addis_ch_benchmark
+
+# Build rule for target.
+addis_ch_benchmark: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 addis_ch_benchmark
+.PHONY : addis_ch_benchmark
+
+# fast build rule for target.
+addis_ch_benchmark/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/addis_ch_benchmark.dir/build.make CMakeFiles/addis_ch_benchmark.dir/build
+.PHONY : addis_ch_benchmark/fast
+
+#=============================================================================
 # Target rules for targets named Experimental
 
 # Build rule for target.
@@ -613,6 +626,30 @@ gtest_main/fast:
 	$(MAKE) $(MAKESILENT) -f _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/build.make _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/build
 .PHONY : gtest_main/fast
 
+src/astar.o: src/astar.cpp.o
+.PHONY : src/astar.o
+
+# target to build an object file
+src/astar.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/addis_ch.dir/build.make CMakeFiles/addis_ch.dir/src/astar.cpp.o
+.PHONY : src/astar.cpp.o
+
+src/astar.i: src/astar.cpp.i
+.PHONY : src/astar.i
+
+# target to preprocess a source file
+src/astar.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/addis_ch.dir/build.make CMakeFiles/addis_ch.dir/src/astar.cpp.i
+.PHONY : src/astar.cpp.i
+
+src/astar.s: src/astar.cpp.s
+.PHONY : src/astar.s
+
+# target to generate assembly for a file
+src/astar.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/addis_ch.dir/build.make CMakeFiles/addis_ch.dir/src/astar.cpp.s
+.PHONY : src/astar.cpp.s
+
 src/dijkstra.o: src/dijkstra.cpp.o
 .PHONY : src/dijkstra.o
 
@@ -685,6 +722,30 @@ src/osm_loader.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/addis_ch.dir/build.make CMakeFiles/addis_ch.dir/src/osm_loader.cpp.s
 .PHONY : src/osm_loader.cpp.s
 
+tests/test_astar.o: tests/test_astar.cpp.o
+.PHONY : tests/test_astar.o
+
+# target to build an object file
+tests/test_astar.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/addis_ch_tests.dir/build.make CMakeFiles/addis_ch_tests.dir/tests/test_astar.cpp.o
+.PHONY : tests/test_astar.cpp.o
+
+tests/test_astar.i: tests/test_astar.cpp.i
+.PHONY : tests/test_astar.i
+
+# target to preprocess a source file
+tests/test_astar.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/addis_ch_tests.dir/build.make CMakeFiles/addis_ch_tests.dir/tests/test_astar.cpp.i
+.PHONY : tests/test_astar.cpp.i
+
+tests/test_astar.s: tests/test_astar.cpp.s
+.PHONY : tests/test_astar.s
+
+# target to generate assembly for a file
+tests/test_astar.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/addis_ch_tests.dir/build.make CMakeFiles/addis_ch_tests.dir/tests/test_astar.cpp.s
+.PHONY : tests/test_astar.cpp.s
+
 tests/test_dijkstra.o: tests/test_dijkstra.cpp.o
 .PHONY : tests/test_dijkstra.o
 
@@ -733,6 +794,30 @@ tests/test_graph.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/addis_ch_tests.dir/build.make CMakeFiles/addis_ch_tests.dir/tests/test_graph.cpp.s
 .PHONY : tests/test_graph.cpp.s
 
+tools/generate_random_queries.o: tools/generate_random_queries.cpp.o
+.PHONY : tools/generate_random_queries.o
+
+# target to build an object file
+tools/generate_random_queries.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/addis_ch_benchmark.dir/build.make CMakeFiles/addis_ch_benchmark.dir/tools/generate_random_queries.cpp.o
+.PHONY : tools/generate_random_queries.cpp.o
+
+tools/generate_random_queries.i: tools/generate_random_queries.cpp.i
+.PHONY : tools/generate_random_queries.i
+
+# target to preprocess a source file
+tools/generate_random_queries.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/addis_ch_benchmark.dir/build.make CMakeFiles/addis_ch_benchmark.dir/tools/generate_random_queries.cpp.i
+.PHONY : tools/generate_random_queries.cpp.i
+
+tools/generate_random_queries.s: tools/generate_random_queries.cpp.s
+.PHONY : tools/generate_random_queries.s
+
+# target to generate assembly for a file
+tools/generate_random_queries.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/addis_ch_benchmark.dir/build.make CMakeFiles/addis_ch_benchmark.dir/tools/generate_random_queries.cpp.s
+.PHONY : tools/generate_random_queries.cpp.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -775,11 +860,15 @@ help:
 	@echo "... NightlyTest"
 	@echo "... NightlyUpdate"
 	@echo "... addis_ch"
+	@echo "... addis_ch_benchmark"
 	@echo "... addis_ch_tests"
 	@echo "... gmock"
 	@echo "... gmock_main"
 	@echo "... gtest"
 	@echo "... gtest_main"
+	@echo "... src/astar.o"
+	@echo "... src/astar.i"
+	@echo "... src/astar.s"
 	@echo "... src/dijkstra.o"
 	@echo "... src/dijkstra.i"
 	@echo "... src/dijkstra.s"
@@ -789,12 +878,18 @@ help:
 	@echo "... src/osm_loader.o"
 	@echo "... src/osm_loader.i"
 	@echo "... src/osm_loader.s"
+	@echo "... tests/test_astar.o"
+	@echo "... tests/test_astar.i"
+	@echo "... tests/test_astar.s"
 	@echo "... tests/test_dijkstra.o"
 	@echo "... tests/test_dijkstra.i"
 	@echo "... tests/test_dijkstra.s"
 	@echo "... tests/test_graph.o"
 	@echo "... tests/test_graph.i"
 	@echo "... tests/test_graph.s"
+	@echo "... tools/generate_random_queries.o"
+	@echo "... tools/generate_random_queries.i"
+	@echo "... tools/generate_random_queries.s"
 .PHONY : help
 
 

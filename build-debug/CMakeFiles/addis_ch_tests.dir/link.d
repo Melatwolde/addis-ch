@@ -4,6 +4,7 @@ addis_ch_tests: \
   /usr/lib/gcc/x86_64-unknown-linux-gnu/16.2.0/crtbeginS.o \
   CMakeFiles/addis_ch_tests.dir/tests/test_graph.cpp.o \
   CMakeFiles/addis_ch_tests.dir/tests/test_dijkstra.cpp.o \
+  CMakeFiles/addis_ch_tests.dir/tests/test_astar.cpp.o \
   libaddis_ch.a \
   lib/libgtest_main.a \
   lib/libgtest.a \
@@ -48,6 +49,8 @@ addis_ch_tests: \
 CMakeFiles/addis_ch_tests.dir/tests/test_graph.cpp.o:
 
 CMakeFiles/addis_ch_tests.dir/tests/test_dijkstra.cpp.o:
+
+CMakeFiles/addis_ch_tests.dir/tests/test_astar.cpp.o:
 
 libaddis_ch.a:
 

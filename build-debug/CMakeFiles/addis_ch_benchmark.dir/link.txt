@@ -1,0 +1,1 @@
+/usr/bin/c++ -g -Wl,--dependency-file=CMakeFiles/addis_ch_benchmark.dir/link.d CMakeFiles/addis_ch_benchmark.dir/tools/generate_random_queries.cpp.o -o addis_ch_benchmark  libaddis_ch.a

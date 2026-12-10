@@ -5,6 +5,7 @@ project(AddisCH VERSION 0.1.0 LANGUAGES CXX)
 option(ADDIS_CH_BUILD_TESTS "Build AddisCH unit tests" ON)
 
 add_library(addis_ch
+    src/astar.cpp
     src/dijkstra.cpp
     src/graph.cpp
     src/osm_loader.cpp
@@ -23,6 +24,16 @@ if(MSVC)
 else()
     target_compile_options(addis_ch PRIVATE -Wall -Wextra -Wpedantic $<$<CONFIG:Debug>:-Werror>)
     target_compile_options(addis_ch PRIVATE $<$<CONFIG:Release>:-O3;-march=native>)
+endif()
+
+add_executable(addis_ch_benchmark tools/generate_random_queries.cpp)
+target_link_libraries(addis_ch_benchmark PRIVATE addis_ch)
+target_compile_features(addis_ch_benchmark PRIVATE cxx_std_20)
+if(MSVC)
+    target_compile_options(addis_ch_benchmark PRIVATE /W4)
+else()
+    target_compile_options(addis_ch_benchmark PRIVATE -Wall -Wextra -Wpedantic)
+    target_compile_options(addis_ch_benchmark PRIVATE $<$<CONFIG:Release>:-O3;-march=native>)
 endif()
 
 if(ADDIS_CH_BUILD_TESTS)
@@ -45,6 +56,7 @@ if(ADDIS_CH_BUILD_TESTS)
     add_executable(addis_ch_tests
         tests/test_graph.cpp
         tests/test_dijkstra.cpp
+        tests/test_astar.cpp
     )
     target_link_libraries(addis_ch_tests PRIVATE addis_ch GTest::gtest_main)
     target_compile_options(addis_ch_tests PRIVATE
