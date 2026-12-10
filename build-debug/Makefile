@@ -650,6 +650,30 @@ src/astar.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/addis_ch.dir/build.make CMakeFiles/addis_ch.dir/src/astar.cpp.s
 .PHONY : src/astar.cpp.s
 
+src/contraction_hierarchies.o: src/contraction_hierarchies.cpp.o
+.PHONY : src/contraction_hierarchies.o
+
+# target to build an object file
+src/contraction_hierarchies.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/addis_ch.dir/build.make CMakeFiles/addis_ch.dir/src/contraction_hierarchies.cpp.o
+.PHONY : src/contraction_hierarchies.cpp.o
+
+src/contraction_hierarchies.i: src/contraction_hierarchies.cpp.i
+.PHONY : src/contraction_hierarchies.i
+
+# target to preprocess a source file
+src/contraction_hierarchies.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/addis_ch.dir/build.make CMakeFiles/addis_ch.dir/src/contraction_hierarchies.cpp.i
+.PHONY : src/contraction_hierarchies.cpp.i
+
+src/contraction_hierarchies.s: src/contraction_hierarchies.cpp.s
+.PHONY : src/contraction_hierarchies.s
+
+# target to generate assembly for a file
+src/contraction_hierarchies.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/addis_ch.dir/build.make CMakeFiles/addis_ch.dir/src/contraction_hierarchies.cpp.s
+.PHONY : src/contraction_hierarchies.cpp.s
+
 src/dijkstra.o: src/dijkstra.cpp.o
 .PHONY : src/dijkstra.o
 
@@ -745,6 +769,30 @@ tests/test_astar.s: tests/test_astar.cpp.s
 tests/test_astar.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/addis_ch_tests.dir/build.make CMakeFiles/addis_ch_tests.dir/tests/test_astar.cpp.s
 .PHONY : tests/test_astar.cpp.s
+
+tests/test_ch_correctness.o: tests/test_ch_correctness.cpp.o
+.PHONY : tests/test_ch_correctness.o
+
+# target to build an object file
+tests/test_ch_correctness.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/addis_ch_tests.dir/build.make CMakeFiles/addis_ch_tests.dir/tests/test_ch_correctness.cpp.o
+.PHONY : tests/test_ch_correctness.cpp.o
+
+tests/test_ch_correctness.i: tests/test_ch_correctness.cpp.i
+.PHONY : tests/test_ch_correctness.i
+
+# target to preprocess a source file
+tests/test_ch_correctness.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/addis_ch_tests.dir/build.make CMakeFiles/addis_ch_tests.dir/tests/test_ch_correctness.cpp.i
+.PHONY : tests/test_ch_correctness.cpp.i
+
+tests/test_ch_correctness.s: tests/test_ch_correctness.cpp.s
+.PHONY : tests/test_ch_correctness.s
+
+# target to generate assembly for a file
+tests/test_ch_correctness.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/addis_ch_tests.dir/build.make CMakeFiles/addis_ch_tests.dir/tests/test_ch_correctness.cpp.s
+.PHONY : tests/test_ch_correctness.cpp.s
 
 tests/test_dijkstra.o: tests/test_dijkstra.cpp.o
 .PHONY : tests/test_dijkstra.o
@@ -869,6 +917,9 @@ help:
 	@echo "... src/astar.o"
 	@echo "... src/astar.i"
 	@echo "... src/astar.s"
+	@echo "... src/contraction_hierarchies.o"
+	@echo "... src/contraction_hierarchies.i"
+	@echo "... src/contraction_hierarchies.s"
 	@echo "... src/dijkstra.o"
 	@echo "... src/dijkstra.i"
 	@echo "... src/dijkstra.s"
@@ -881,6 +932,9 @@ help:
 	@echo "... tests/test_astar.o"
 	@echo "... tests/test_astar.i"
 	@echo "... tests/test_astar.s"
+	@echo "... tests/test_ch_correctness.o"
+	@echo "... tests/test_ch_correctness.i"
+	@echo "... tests/test_ch_correctness.s"
 	@echo "... tests/test_dijkstra.o"
 	@echo "... tests/test_dijkstra.i"
 	@echo "... tests/test_dijkstra.s"

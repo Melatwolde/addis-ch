@@ -129,6 +129,67 @@ addis_ch/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/addis_ch.dir/build.make CMakeFiles/addis_ch.dir/build
 .PHONY : addis_ch/fast
 
+#=============================================================================
+# Target rules for targets named addis_ch_benchmark
+
+# Build rule for target.
+addis_ch_benchmark: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 addis_ch_benchmark
+.PHONY : addis_ch_benchmark
+
+# fast build rule for target.
+addis_ch_benchmark/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/addis_ch_benchmark.dir/build.make CMakeFiles/addis_ch_benchmark.dir/build
+.PHONY : addis_ch_benchmark/fast
+
+src/astar.o: src/astar.cpp.o
+.PHONY : src/astar.o
+
+# target to build an object file
+src/astar.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/addis_ch.dir/build.make CMakeFiles/addis_ch.dir/src/astar.cpp.o
+.PHONY : src/astar.cpp.o
+
+src/astar.i: src/astar.cpp.i
+.PHONY : src/astar.i
+
+# target to preprocess a source file
+src/astar.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/addis_ch.dir/build.make CMakeFiles/addis_ch.dir/src/astar.cpp.i
+.PHONY : src/astar.cpp.i
+
+src/astar.s: src/astar.cpp.s
+.PHONY : src/astar.s
+
+# target to generate assembly for a file
+src/astar.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/addis_ch.dir/build.make CMakeFiles/addis_ch.dir/src/astar.cpp.s
+.PHONY : src/astar.cpp.s
+
+src/contraction_hierarchies.o: src/contraction_hierarchies.cpp.o
+.PHONY : src/contraction_hierarchies.o
+
+# target to build an object file
+src/contraction_hierarchies.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/addis_ch.dir/build.make CMakeFiles/addis_ch.dir/src/contraction_hierarchies.cpp.o
+.PHONY : src/contraction_hierarchies.cpp.o
+
+src/contraction_hierarchies.i: src/contraction_hierarchies.cpp.i
+.PHONY : src/contraction_hierarchies.i
+
+# target to preprocess a source file
+src/contraction_hierarchies.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/addis_ch.dir/build.make CMakeFiles/addis_ch.dir/src/contraction_hierarchies.cpp.i
+.PHONY : src/contraction_hierarchies.cpp.i
+
+src/contraction_hierarchies.s: src/contraction_hierarchies.cpp.s
+.PHONY : src/contraction_hierarchies.s
+
+# target to generate assembly for a file
+src/contraction_hierarchies.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/addis_ch.dir/build.make CMakeFiles/addis_ch.dir/src/contraction_hierarchies.cpp.s
+.PHONY : src/contraction_hierarchies.cpp.s
+
 src/dijkstra.o: src/dijkstra.cpp.o
 .PHONY : src/dijkstra.o
 
@@ -201,6 +262,30 @@ src/osm_loader.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/addis_ch.dir/build.make CMakeFiles/addis_ch.dir/src/osm_loader.cpp.s
 .PHONY : src/osm_loader.cpp.s
 
+tools/generate_random_queries.o: tools/generate_random_queries.cpp.o
+.PHONY : tools/generate_random_queries.o
+
+# target to build an object file
+tools/generate_random_queries.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/addis_ch_benchmark.dir/build.make CMakeFiles/addis_ch_benchmark.dir/tools/generate_random_queries.cpp.o
+.PHONY : tools/generate_random_queries.cpp.o
+
+tools/generate_random_queries.i: tools/generate_random_queries.cpp.i
+.PHONY : tools/generate_random_queries.i
+
+# target to preprocess a source file
+tools/generate_random_queries.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/addis_ch_benchmark.dir/build.make CMakeFiles/addis_ch_benchmark.dir/tools/generate_random_queries.cpp.i
+.PHONY : tools/generate_random_queries.cpp.i
+
+tools/generate_random_queries.s: tools/generate_random_queries.cpp.s
+.PHONY : tools/generate_random_queries.s
+
+# target to generate assembly for a file
+tools/generate_random_queries.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/addis_ch_benchmark.dir/build.make CMakeFiles/addis_ch_benchmark.dir/tools/generate_random_queries.cpp.s
+.PHONY : tools/generate_random_queries.cpp.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -210,6 +295,13 @@ help:
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
 	@echo "... addis_ch"
+	@echo "... addis_ch_benchmark"
+	@echo "... src/astar.o"
+	@echo "... src/astar.i"
+	@echo "... src/astar.s"
+	@echo "... src/contraction_hierarchies.o"
+	@echo "... src/contraction_hierarchies.i"
+	@echo "... src/contraction_hierarchies.s"
 	@echo "... src/dijkstra.o"
 	@echo "... src/dijkstra.i"
 	@echo "... src/dijkstra.s"
@@ -219,6 +311,9 @@ help:
 	@echo "... src/osm_loader.o"
 	@echo "... src/osm_loader.i"
 	@echo "... src/osm_loader.s"
+	@echo "... tools/generate_random_queries.o"
+	@echo "... tools/generate_random_queries.i"
+	@echo "... tools/generate_random_queries.s"
 .PHONY : help
 
 

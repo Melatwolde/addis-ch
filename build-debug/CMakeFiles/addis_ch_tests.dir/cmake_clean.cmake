@@ -2,6 +2,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/addis_ch_tests.dir/link.d"
   "CMakeFiles/addis_ch_tests.dir/tests/test_astar.cpp.o"
   "CMakeFiles/addis_ch_tests.dir/tests/test_astar.cpp.o.d"
+  "CMakeFiles/addis_ch_tests.dir/tests/test_ch_correctness.cpp.o"
+  "CMakeFiles/addis_ch_tests.dir/tests/test_ch_correctness.cpp.o.d"
   "CMakeFiles/addis_ch_tests.dir/tests/test_dijkstra.cpp.o"
   "CMakeFiles/addis_ch_tests.dir/tests/test_dijkstra.cpp.o.d"
   "CMakeFiles/addis_ch_tests.dir/tests/test_graph.cpp.o"

@@ -1,2 +1,2 @@
-/usr/bin/ar qc libaddis_ch.a CMakeFiles/addis_ch.dir/src/dijkstra.cpp.o CMakeFiles/addis_ch.dir/src/graph.cpp.o CMakeFiles/addis_ch.dir/src/osm_loader.cpp.o
+/usr/bin/ar qc libaddis_ch.a CMakeFiles/addis_ch.dir/src/astar.cpp.o CMakeFiles/addis_ch.dir/src/contraction_hierarchies.cpp.o CMakeFiles/addis_ch.dir/src/dijkstra.cpp.o CMakeFiles/addis_ch.dir/src/graph.cpp.o CMakeFiles/addis_ch.dir/src/osm_loader.cpp.o
 /usr/bin/ranlib libaddis_ch.a

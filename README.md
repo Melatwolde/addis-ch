@@ -37,5 +37,6 @@ The optional arguments are query count and random seed. The harness constructs
 one reproducible set of connected source/target pairs, excludes pair generation
 from measurements, verifies all algorithms return identical distances, then
 reports total, p50, p90, p99, and p99.9 latency plus mean settled nodes for
-target-directed Dijkstra, bidirectional Dijkstra, and A*. Add `--directed` to
-preserve the directions listed in the input file.
+target-directed Dijkstra, bidirectional Dijkstra, A*, and CH. CH preprocessing
+is intentionally excluded from the latency table. Add `--directed` to preserve
+the directions listed in the input file.

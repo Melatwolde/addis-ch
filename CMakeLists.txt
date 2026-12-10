@@ -6,6 +6,7 @@ option(ADDIS_CH_BUILD_TESTS "Build AddisCH unit tests" ON)
 
 add_library(addis_ch
     src/astar.cpp
+    src/contraction_hierarchies.cpp
     src/dijkstra.cpp
     src/graph.cpp
     src/osm_loader.cpp
@@ -57,6 +58,7 @@ if(ADDIS_CH_BUILD_TESTS)
         tests/test_graph.cpp
         tests/test_dijkstra.cpp
         tests/test_astar.cpp
+        tests/test_ch_correctness.cpp
     )
     target_link_libraries(addis_ch_tests PRIVATE addis_ch GTest::gtest_main)
     target_compile_options(addis_ch_tests PRIVATE

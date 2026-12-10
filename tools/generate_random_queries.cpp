@@ -13,6 +13,7 @@
 #include <vector>
 
 #include "addis_ch/astar.hpp"
+#include "addis_ch/contraction_hierarchies.hpp"
 #include "addis_ch/dijkstra.hpp"
 #include "addis_ch/osm_loader.hpp"
 
@@ -123,6 +124,10 @@ int main(int argc, char* argv[]) {
             throw std::runtime_error("could not generate enough connected query pairs");
         }
         const addis_ch::AStarContext astar_context(graph);
+        // Preprocessing is intentionally outside the query benchmark. CH build
+        // time and memory are separate deployment trade-offs from latency.
+        const addis_ch::ContractionHierarchies hierarchy =
+            addis_ch::ContractionHierarchies::build(graph);
 
         const std::vector<Sample> dijkstra_samples = benchmark(
             queries, [&graph](NodeId source, NodeId target) { return addis_ch::dijkstra_to_target(graph, source, target); });
@@ -132,11 +137,18 @@ int main(int argc, char* argv[]) {
             queries, [&astar_context](NodeId source, NodeId target) {
                 return addis_ch::astar(astar_context, source, target);
             });
+        const std::vector<Sample> ch_samples = benchmark(
+            queries, [&hierarchy](NodeId source, NodeId target) { return hierarchy.query(source, target); });
         for (std::size_t i = 0; i < queries.size(); ++i) {
             if (dijkstra_samples[i].distance != bidirectional_samples[i].distance ||
                 dijkstra_samples[i].distance != astar_samples[i].distance) {
                 throw std::logic_error("routing algorithms disagree on a generated query");
             }
+        for (std::size_t i = 0; i < queries.size(); ++i) {
+            if (dijkstra_samples[i].distance != ch_samples[i].distance) {
+                throw std::logic_error("CH query disagrees with Dijkstra");
+            }
+        }
         }
 
         std::cout << "queries=" << queries.size() << " seed=" << seed << " nodes=" << graph.node_count()
@@ -147,6 +159,7 @@ int main(int argc, char* argv[]) {
         print_row("Dijkstra", dijkstra_samples);
         print_row("BiDijkstra", bidirectional_samples);
         print_row("A*", astar_samples);
+        print_row("CH", ch_samples);
         return EXIT_SUCCESS;
     } catch (const std::exception& error) {
         std::cerr << "benchmark error: " << error.what() << '\n';

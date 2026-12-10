@@ -5,6 +5,7 @@ addis_ch_tests: \
   CMakeFiles/addis_ch_tests.dir/tests/test_graph.cpp.o \
   CMakeFiles/addis_ch_tests.dir/tests/test_dijkstra.cpp.o \
   CMakeFiles/addis_ch_tests.dir/tests/test_astar.cpp.o \
+  CMakeFiles/addis_ch_tests.dir/tests/test_ch_correctness.cpp.o \
   libaddis_ch.a \
   lib/libgtest_main.a \
   lib/libgtest.a \
@@ -51,6 +52,8 @@ CMakeFiles/addis_ch_tests.dir/tests/test_graph.cpp.o:
 CMakeFiles/addis_ch_tests.dir/tests/test_dijkstra.cpp.o:
 
 CMakeFiles/addis_ch_tests.dir/tests/test_astar.cpp.o:
+
+CMakeFiles/addis_ch_tests.dir/tests/test_ch_correctness.cpp.o:
 
 libaddis_ch.a:
 

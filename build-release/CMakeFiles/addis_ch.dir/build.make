@@ -72,10 +72,38 @@ include CMakeFiles/addis_ch.dir/flags.make
 CMakeFiles/addis_ch.dir/codegen:
 .PHONY : CMakeFiles/addis_ch.dir/codegen
 
+CMakeFiles/addis_ch.dir/src/astar.cpp.o: CMakeFiles/addis_ch.dir/flags.make
+CMakeFiles/addis_ch.dir/src/astar.cpp.o: /home/zoe/addis-ch/src/astar.cpp
+CMakeFiles/addis_ch.dir/src/astar.cpp.o: CMakeFiles/addis_ch.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/zoe/addis-ch/build-release/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/addis_ch.dir/src/astar.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/addis_ch.dir/src/astar.cpp.o -MF CMakeFiles/addis_ch.dir/src/astar.cpp.o.d -o CMakeFiles/addis_ch.dir/src/astar.cpp.o -c /home/zoe/addis-ch/src/astar.cpp
+
+CMakeFiles/addis_ch.dir/src/astar.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/addis_ch.dir/src/astar.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/zoe/addis-ch/src/astar.cpp > CMakeFiles/addis_ch.dir/src/astar.cpp.i
+
+CMakeFiles/addis_ch.dir/src/astar.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/addis_ch.dir/src/astar.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/zoe/addis-ch/src/astar.cpp -o CMakeFiles/addis_ch.dir/src/astar.cpp.s
+
+CMakeFiles/addis_ch.dir/src/contraction_hierarchies.cpp.o: CMakeFiles/addis_ch.dir/flags.make
+CMakeFiles/addis_ch.dir/src/contraction_hierarchies.cpp.o: /home/zoe/addis-ch/src/contraction_hierarchies.cpp
+CMakeFiles/addis_ch.dir/src/contraction_hierarchies.cpp.o: CMakeFiles/addis_ch.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/zoe/addis-ch/build-release/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/addis_ch.dir/src/contraction_hierarchies.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/addis_ch.dir/src/contraction_hierarchies.cpp.o -MF CMakeFiles/addis_ch.dir/src/contraction_hierarchies.cpp.o.d -o CMakeFiles/addis_ch.dir/src/contraction_hierarchies.cpp.o -c /home/zoe/addis-ch/src/contraction_hierarchies.cpp
+
+CMakeFiles/addis_ch.dir/src/contraction_hierarchies.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/addis_ch.dir/src/contraction_hierarchies.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/zoe/addis-ch/src/contraction_hierarchies.cpp > CMakeFiles/addis_ch.dir/src/contraction_hierarchies.cpp.i
+
+CMakeFiles/addis_ch.dir/src/contraction_hierarchies.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/addis_ch.dir/src/contraction_hierarchies.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/zoe/addis-ch/src/contraction_hierarchies.cpp -o CMakeFiles/addis_ch.dir/src/contraction_hierarchies.cpp.s
+
 CMakeFiles/addis_ch.dir/src/dijkstra.cpp.o: CMakeFiles/addis_ch.dir/flags.make
 CMakeFiles/addis_ch.dir/src/dijkstra.cpp.o: /home/zoe/addis-ch/src/dijkstra.cpp
 CMakeFiles/addis_ch.dir/src/dijkstra.cpp.o: CMakeFiles/addis_ch.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/zoe/addis-ch/build-release/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/addis_ch.dir/src/dijkstra.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/zoe/addis-ch/build-release/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/addis_ch.dir/src/dijkstra.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/addis_ch.dir/src/dijkstra.cpp.o -MF CMakeFiles/addis_ch.dir/src/dijkstra.cpp.o.d -o CMakeFiles/addis_ch.dir/src/dijkstra.cpp.o -c /home/zoe/addis-ch/src/dijkstra.cpp
 
 CMakeFiles/addis_ch.dir/src/dijkstra.cpp.i: cmake_force
@@ -89,7 +117,7 @@ CMakeFiles/addis_ch.dir/src/dijkstra.cpp.s: cmake_force
 CMakeFiles/addis_ch.dir/src/graph.cpp.o: CMakeFiles/addis_ch.dir/flags.make
 CMakeFiles/addis_ch.dir/src/graph.cpp.o: /home/zoe/addis-ch/src/graph.cpp
 CMakeFiles/addis_ch.dir/src/graph.cpp.o: CMakeFiles/addis_ch.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/zoe/addis-ch/build-release/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/addis_ch.dir/src/graph.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/zoe/addis-ch/build-release/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/addis_ch.dir/src/graph.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/addis_ch.dir/src/graph.cpp.o -MF CMakeFiles/addis_ch.dir/src/graph.cpp.o.d -o CMakeFiles/addis_ch.dir/src/graph.cpp.o -c /home/zoe/addis-ch/src/graph.cpp
 
 CMakeFiles/addis_ch.dir/src/graph.cpp.i: cmake_force
@@ -103,7 +131,7 @@ CMakeFiles/addis_ch.dir/src/graph.cpp.s: cmake_force
 CMakeFiles/addis_ch.dir/src/osm_loader.cpp.o: CMakeFiles/addis_ch.dir/flags.make
 CMakeFiles/addis_ch.dir/src/osm_loader.cpp.o: /home/zoe/addis-ch/src/osm_loader.cpp
 CMakeFiles/addis_ch.dir/src/osm_loader.cpp.o: CMakeFiles/addis_ch.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/zoe/addis-ch/build-release/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/addis_ch.dir/src/osm_loader.cpp.o"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/zoe/addis-ch/build-release/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/addis_ch.dir/src/osm_loader.cpp.o"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/addis_ch.dir/src/osm_loader.cpp.o -MF CMakeFiles/addis_ch.dir/src/osm_loader.cpp.o.d -o CMakeFiles/addis_ch.dir/src/osm_loader.cpp.o -c /home/zoe/addis-ch/src/osm_loader.cpp
 
 CMakeFiles/addis_ch.dir/src/osm_loader.cpp.i: cmake_force
@@ -116,6 +144,8 @@ CMakeFiles/addis_ch.dir/src/osm_loader.cpp.s: cmake_force
 
 # Object files for target addis_ch
 addis_ch_OBJECTS = \
+"CMakeFiles/addis_ch.dir/src/astar.cpp.o" \
+"CMakeFiles/addis_ch.dir/src/contraction_hierarchies.cpp.o" \
 "CMakeFiles/addis_ch.dir/src/dijkstra.cpp.o" \
 "CMakeFiles/addis_ch.dir/src/graph.cpp.o" \
 "CMakeFiles/addis_ch.dir/src/osm_loader.cpp.o"
@@ -123,12 +153,14 @@ addis_ch_OBJECTS = \
 # External object files for target addis_ch
 addis_ch_EXTERNAL_OBJECTS =
 
+libaddis_ch.a: CMakeFiles/addis_ch.dir/src/astar.cpp.o
+libaddis_ch.a: CMakeFiles/addis_ch.dir/src/contraction_hierarchies.cpp.o
 libaddis_ch.a: CMakeFiles/addis_ch.dir/src/dijkstra.cpp.o
 libaddis_ch.a: CMakeFiles/addis_ch.dir/src/graph.cpp.o
 libaddis_ch.a: CMakeFiles/addis_ch.dir/src/osm_loader.cpp.o
 libaddis_ch.a: CMakeFiles/addis_ch.dir/build.make
 libaddis_ch.a: CMakeFiles/addis_ch.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/zoe/addis-ch/build-release/CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Linking CXX static library libaddis_ch.a"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/zoe/addis-ch/build-release/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Linking CXX static library libaddis_ch.a"
 	$(CMAKE_COMMAND) -P CMakeFiles/addis_ch.dir/cmake_clean_target.cmake
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/addis_ch.dir/link.txt --verbose=$(VERBOSE)
 

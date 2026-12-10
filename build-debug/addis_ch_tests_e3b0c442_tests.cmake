@@ -61,4 +61,31 @@ set_tests_properties([=[AStarTest.MatchesDijkstraOnRandomDirectedGeographicGraph
     SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==]
     
 )
-set(addis_ch_tests_TESTS [==[GraphTest.FinalizeProducesContiguousForwardAndReverseCsr]==] [==[GraphTest.UndirectedConstructionStagesBothDirections]==] [==[DijkstraTest.FindsKnownShortestPathAndReconstructsIt]==] [==[DijkstraTest.ReportsUnreachableTarget]==] [==[DijkstraTest.BidirectionalMatchesOneToAllOnRandomDirectedGraphs]==] [==[AStarTest.FindsTheSameShortestDistanceAndPathCostAsDijkstra]==] [==[AStarTest.MatchesDijkstraOnRandomDirectedGeographicGraphs]==])
+add_test([=[ContractionHierarchiesTest.MatchesDijkstraOnKnownDirectedGraph]=]  /home/zoe/addis-ch/build-debug/addis_ch_tests [==[--gtest_filter=ContractionHierarchiesTest.MatchesDijkstraOnKnownDirectedGraph]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[ContractionHierarchiesTest.MatchesDijkstraOnKnownDirectedGraph]=]
+  PROPERTIES
+    
+    DEF_SOURCE_LINE [==[/home/zoe/addis-ch/tests/test_ch_correctness.cpp:14]==]
+    WORKING_DIRECTORY [==[/home/zoe/addis-ch/build-debug]==]
+    SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==]
+    
+)
+add_test([=[ContractionHierarchiesTest.HonorsAnExplicitContractionOrder]=]  /home/zoe/addis-ch/build-debug/addis_ch_tests [==[--gtest_filter=ContractionHierarchiesTest.HonorsAnExplicitContractionOrder]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[ContractionHierarchiesTest.HonorsAnExplicitContractionOrder]=]
+  PROPERTIES
+    
+    DEF_SOURCE_LINE [==[/home/zoe/addis-ch/tests/test_ch_correctness.cpp:33]==]
+    WORKING_DIRECTORY [==[/home/zoe/addis-ch/build-debug]==]
+    SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==]
+    
+)
+add_test([=[ContractionHierarchiesTest.BrutalRandomAllPairsMatchDijkstraExactly]=]  /home/zoe/addis-ch/build-debug/addis_ch_tests [==[--gtest_filter=ContractionHierarchiesTest.BrutalRandomAllPairsMatchDijkstraExactly]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[ContractionHierarchiesTest.BrutalRandomAllPairsMatchDijkstraExactly]=]
+  PROPERTIES
+    
+    DEF_SOURCE_LINE [==[/home/zoe/addis-ch/tests/test_ch_correctness.cpp:48]==]
+    WORKING_DIRECTORY [==[/home/zoe/addis-ch/build-debug]==]
+    SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==]
+    
+)
+set(addis_ch_tests_TESTS [==[GraphTest.FinalizeProducesContiguousForwardAndReverseCsr]==] [==[GraphTest.UndirectedConstructionStagesBothDirections]==] [==[DijkstraTest.FindsKnownShortestPathAndReconstructsIt]==] [==[DijkstraTest.ReportsUnreachableTarget]==] [==[DijkstraTest.BidirectionalMatchesOneToAllOnRandomDirectedGraphs]==] [==[AStarTest.FindsTheSameShortestDistanceAndPathCostAsDijkstra]==] [==[AStarTest.MatchesDijkstraOnRandomDirectedGeographicGraphs]==] [==[ContractionHierarchiesTest.MatchesDijkstraOnKnownDirectedGraph]==] [==[ContractionHierarchiesTest.HonorsAnExplicitContractionOrder]==] [==[ContractionHierarchiesTest.BrutalRandomAllPairsMatchDijkstraExactly]==])

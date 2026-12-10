@@ -271,6 +271,7 @@ CMakeFiles/addis_ch_benchmark.dir/tools/generate_random_queries.cpp.o: \
  /home/zoe/addis-ch/include/addis_ch/astar.hpp \
  /home/zoe/addis-ch/include/addis_ch/graph.hpp \
  /home/zoe/addis-ch/include/addis_ch/types.hpp \
+ /home/zoe/addis-ch/include/addis_ch/contraction_hierarchies.hpp \
  /home/zoe/addis-ch/include/addis_ch/dijkstra.hpp \
  /home/zoe/addis-ch/include/addis_ch/osm_loader.hpp \
  /usr/include/c++/16.2.0/filesystem /usr/include/c++/16.2.0/bits/fs_fwd.h \

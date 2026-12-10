@@ -1,5 +1,5 @@
 {
-  "tests": 7,
+  "tests": 10,
   "name": "AllTests",
   "testsuites": [
     {
@@ -52,6 +52,27 @@
           "name": "MatchesDijkstraOnRandomDirectedGeographicGraphs",
           "file": "\/home\/zoe\/addis-ch\/tests\/test_astar.cpp",
           "line": 29
+        }
+      ]
+    },
+    {
+      "name": "ContractionHierarchiesTest",
+      "tests": 3,
+      "testsuite": [
+        {
+          "name": "MatchesDijkstraOnKnownDirectedGraph",
+          "file": "\/home\/zoe\/addis-ch\/tests\/test_ch_correctness.cpp",
+          "line": 14
+        },
+        {
+          "name": "HonorsAnExplicitContractionOrder",
+          "file": "\/home\/zoe\/addis-ch\/tests\/test_ch_correctness.cpp",
+          "line": 33
+        },
+        {
+          "name": "BrutalRandomAllPairsMatchDijkstraExactly",
+          "file": "\/home\/zoe\/addis-ch\/tests\/test_ch_correctness.cpp",
+          "line": 48
         }
       ]
     }
