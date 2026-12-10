@@ -1,0 +1,43 @@
+{
+  "tests": 5,
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "GraphTest",
+      "tests": 2,
+      "testsuite": [
+        {
+          "name": "FinalizeProducesContiguousForwardAndReverseCsr",
+          "file": "\/home\/zoe\/addis-ch\/tests\/test_graph.cpp",
+          "line": 10
+        },
+        {
+          "name": "UndirectedConstructionStagesBothDirections",
+          "file": "\/home\/zoe\/addis-ch\/tests\/test_graph.cpp",
+          "line": 32
+        }
+      ]
+    },
+    {
+      "name": "DijkstraTest",
+      "tests": 3,
+      "testsuite": [
+        {
+          "name": "FindsKnownShortestPathAndReconstructsIt",
+          "file": "\/home\/zoe\/addis-ch\/tests\/test_dijkstra.cpp",
+          "line": 33
+        },
+        {
+          "name": "ReportsUnreachableTarget",
+          "file": "\/home\/zoe\/addis-ch\/tests\/test_dijkstra.cpp",
+          "line": 57
+        },
+        {
+          "name": "BidirectionalMatchesOneToAllOnRandomDirectedGraphs",
+          "file": "\/home\/zoe\/addis-ch\/tests\/test_dijkstra.cpp",
+          "line": 70
+        }
+      ]
+    }
+  ]
+}

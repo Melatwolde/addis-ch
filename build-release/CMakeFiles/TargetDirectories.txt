@@ -1,0 +1,3 @@
+/home/zoe/addis-ch/build-release/CMakeFiles/addis_ch.dir
+/home/zoe/addis-ch/build-release/CMakeFiles/edit_cache.dir
+/home/zoe/addis-ch/build-release/CMakeFiles/rebuild_cache.dir

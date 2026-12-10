@@ -1,0 +1,46 @@
+add_test([=[GraphTest.FinalizeProducesContiguousForwardAndReverseCsr]=]  /home/zoe/addis-ch/build-debug/addis_ch_tests [==[--gtest_filter=GraphTest.FinalizeProducesContiguousForwardAndReverseCsr]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[GraphTest.FinalizeProducesContiguousForwardAndReverseCsr]=]
+  PROPERTIES
+    
+    DEF_SOURCE_LINE [==[/home/zoe/addis-ch/tests/test_graph.cpp:10]==]
+    WORKING_DIRECTORY [==[/home/zoe/addis-ch/build-debug]==]
+    SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==]
+    
+)
+add_test([=[GraphTest.UndirectedConstructionStagesBothDirections]=]  /home/zoe/addis-ch/build-debug/addis_ch_tests [==[--gtest_filter=GraphTest.UndirectedConstructionStagesBothDirections]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[GraphTest.UndirectedConstructionStagesBothDirections]=]
+  PROPERTIES
+    
+    DEF_SOURCE_LINE [==[/home/zoe/addis-ch/tests/test_graph.cpp:32]==]
+    WORKING_DIRECTORY [==[/home/zoe/addis-ch/build-debug]==]
+    SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==]
+    
+)
+add_test([=[DijkstraTest.FindsKnownShortestPathAndReconstructsIt]=]  /home/zoe/addis-ch/build-debug/addis_ch_tests [==[--gtest_filter=DijkstraTest.FindsKnownShortestPathAndReconstructsIt]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[DijkstraTest.FindsKnownShortestPathAndReconstructsIt]=]
+  PROPERTIES
+    
+    DEF_SOURCE_LINE [==[/home/zoe/addis-ch/tests/test_dijkstra.cpp:33]==]
+    WORKING_DIRECTORY [==[/home/zoe/addis-ch/build-debug]==]
+    SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==]
+    
+)
+add_test([=[DijkstraTest.ReportsUnreachableTarget]=]  /home/zoe/addis-ch/build-debug/addis_ch_tests [==[--gtest_filter=DijkstraTest.ReportsUnreachableTarget]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[DijkstraTest.ReportsUnreachableTarget]=]
+  PROPERTIES
+    
+    DEF_SOURCE_LINE [==[/home/zoe/addis-ch/tests/test_dijkstra.cpp:57]==]
+    WORKING_DIRECTORY [==[/home/zoe/addis-ch/build-debug]==]
+    SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==]
+    
+)
+add_test([=[DijkstraTest.BidirectionalMatchesOneToAllOnRandomDirectedGraphs]=]  /home/zoe/addis-ch/build-debug/addis_ch_tests [==[--gtest_filter=DijkstraTest.BidirectionalMatchesOneToAllOnRandomDirectedGraphs]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[DijkstraTest.BidirectionalMatchesOneToAllOnRandomDirectedGraphs]=]
+  PROPERTIES
+    
+    DEF_SOURCE_LINE [==[/home/zoe/addis-ch/tests/test_dijkstra.cpp:70]==]
+    WORKING_DIRECTORY [==[/home/zoe/addis-ch/build-debug]==]
+    SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==]
+    
+)
+set(addis_ch_tests_TESTS [==[GraphTest.FinalizeProducesContiguousForwardAndReverseCsr]==] [==[GraphTest.UndirectedConstructionStagesBothDirections]==] [==[DijkstraTest.FindsKnownShortestPathAndReconstructsIt]==] [==[DijkstraTest.ReportsUnreachableTarget]==] [==[DijkstraTest.BidirectionalMatchesOneToAllOnRandomDirectedGraphs]==])

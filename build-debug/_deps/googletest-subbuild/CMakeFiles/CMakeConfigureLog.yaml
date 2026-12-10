@@ -1,0 +1,54 @@
+
+---
+events:
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake-4.4/Modules/CMakeDetermineSystem.cmake:12 (find_program)"
+      - "CMakeLists.txt:16 (project)"
+    mode: "program"
+    variable: "CMAKE_UNAME"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "uname"
+    candidate_directories:
+      - "/home/zoe/.opencode/bin/"
+      - "/home/zoe/.codex/tmp/arg0-linux/codex-arg0nr7GCh/"
+      - "/app/bin/"
+      - "/usr/bin/"
+      - "/home/zoe/.var/app/com.visualstudio.code/data/node_modules/bin/"
+      - "/home/zoe/.var/app/com.visualstudio.code/data/vscode/extensions/openai.chatgpt-26.1204.51411-linux-x64/bin/linux-x86_64/"
+      - "/bin/"
+      - "/usr/local/bin/"
+    searched_directories:
+      - "/home/zoe/.opencode/bin/uname"
+      - "/home/zoe/.codex/tmp/arg0-linux/codex-arg0nr7GCh/uname"
+      - "/app/bin/uname"
+    found: "/usr/bin/uname"
+    search_context:
+      ENV{PATH}:
+        - "/home/zoe/.opencode/bin"
+        - "/home/zoe/.opencode/bin"
+        - "/home/zoe/.codex/tmp/arg0-linux/codex-arg0nr7GCh"
+        - "/app/bin"
+        - "/app/bin"
+        - "/app/bin"
+        - "/usr/bin"
+        - "/home/zoe/.var/app/com.visualstudio.code/data/node_modules/bin"
+        - "/home/zoe/.var/app/com.visualstudio.code/data/vscode/extensions/openai.chatgpt-26.1204.51411-linux-x64/bin/linux-x86_64"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-4.4/Modules/CMakeDetermineSystem.cmake:218 (message)"
+      - "CMakeLists.txt:16 (project)"
+    message: |
+      The system is: Linux - 7.3.6-100.fc43.x86_64 - x86_64
+...

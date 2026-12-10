@@ -1,0 +1,5 @@
+if(EXISTS "/home/zoe/addis-ch/build-debug/addis_ch_tests_e3b0c442_tests.cmake")
+  include("/home/zoe/addis-ch/build-debug/addis_ch_tests_e3b0c442_tests.cmake")
+else()
+  add_test(addis_ch_tests_NOT_BUILT addis_ch_tests_NOT_BUILT)
+endif()
