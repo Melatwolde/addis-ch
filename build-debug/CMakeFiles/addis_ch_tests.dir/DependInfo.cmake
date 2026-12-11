@@ -12,6 +12,7 @@ set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/home/zoe/addis-ch/tests/test_ch_correctness.cpp" "CMakeFiles/addis_ch_tests.dir/tests/test_ch_correctness.cpp.o" "gcc" "CMakeFiles/addis_ch_tests.dir/tests/test_ch_correctness.cpp.o.d"
   "/home/zoe/addis-ch/tests/test_dijkstra.cpp" "CMakeFiles/addis_ch_tests.dir/tests/test_dijkstra.cpp.o" "gcc" "CMakeFiles/addis_ch_tests.dir/tests/test_dijkstra.cpp.o.d"
   "/home/zoe/addis-ch/tests/test_graph.cpp" "CMakeFiles/addis_ch_tests.dir/tests/test_graph.cpp.o" "gcc" "CMakeFiles/addis_ch_tests.dir/tests/test_graph.cpp.o.d"
+  "/home/zoe/addis-ch/tests/test_query_server.cpp" "CMakeFiles/addis_ch_tests.dir/tests/test_query_server.cpp.o" "gcc" "CMakeFiles/addis_ch_tests.dir/tests/test_query_server.cpp.o.d"
   "" "addis_ch_tests" "gcc" "CMakeFiles/addis_ch_tests.dir/link.d"
   )
 

@@ -17,6 +17,9 @@
 //Build AddisCH unit tests
 ADDIS_CH_BUILD_TESTS:BOOL=ON
 
+//Keep frame pointers and debug symbols for perf/cachegrind
+ADDIS_CH_ENABLE_PROFILING:BOOL=OFF
+
 //Value Computed by CMake
 AddisCH_BINARY_DIR:STATIC=/home/zoe/addis-ch/build-debug
 

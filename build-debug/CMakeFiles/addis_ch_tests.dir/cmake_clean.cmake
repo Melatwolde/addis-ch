@@ -8,6 +8,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/addis_ch_tests.dir/tests/test_dijkstra.cpp.o.d"
   "CMakeFiles/addis_ch_tests.dir/tests/test_graph.cpp.o"
   "CMakeFiles/addis_ch_tests.dir/tests/test_graph.cpp.o.d"
+  "CMakeFiles/addis_ch_tests.dir/tests/test_query_server.cpp.o"
+  "CMakeFiles/addis_ch_tests.dir/tests/test_query_server.cpp.o.d"
   "addis_ch_tests"
   "addis_ch_tests.pdb"
   "addis_ch_tests_e3b0c442_tests.cmake"

@@ -88,4 +88,13 @@ set_tests_properties([=[ContractionHierarchiesTest.BrutalRandomAllPairsMatchDijk
     SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==]
     
 )
-set(addis_ch_tests_TESTS [==[GraphTest.FinalizeProducesContiguousForwardAndReverseCsr]==] [==[GraphTest.UndirectedConstructionStagesBothDirections]==] [==[DijkstraTest.FindsKnownShortestPathAndReconstructsIt]==] [==[DijkstraTest.ReportsUnreachableTarget]==] [==[DijkstraTest.BidirectionalMatchesOneToAllOnRandomDirectedGraphs]==] [==[AStarTest.FindsTheSameShortestDistanceAndPathCostAsDijkstra]==] [==[AStarTest.MatchesDijkstraOnRandomDirectedGeographicGraphs]==] [==[ContractionHierarchiesTest.MatchesDijkstraOnKnownDirectedGraph]==] [==[ContractionHierarchiesTest.HonorsAnExplicitContractionOrder]==] [==[ContractionHierarchiesTest.BrutalRandomAllPairsMatchDijkstraExactly]==])
+add_test([=[QueryServerTest.ConcurrentRequestsMatchExpectedRoutes]=]  /home/zoe/addis-ch/build-debug/addis_ch_tests [==[--gtest_filter=QueryServerTest.ConcurrentRequestsMatchExpectedRoutes]==] --gtest_also_run_disabled_tests)
+set_tests_properties([=[QueryServerTest.ConcurrentRequestsMatchExpectedRoutes]=]
+  PROPERTIES
+    
+    DEF_SOURCE_LINE [==[/home/zoe/addis-ch/tests/test_query_server.cpp:12]==]
+    WORKING_DIRECTORY [==[/home/zoe/addis-ch/build-debug]==]
+    SKIP_REGULAR_EXPRESSION [==[\[  SKIPPED \]]==]
+    
+)
+set(addis_ch_tests_TESTS [==[GraphTest.FinalizeProducesContiguousForwardAndReverseCsr]==] [==[GraphTest.UndirectedConstructionStagesBothDirections]==] [==[DijkstraTest.FindsKnownShortestPathAndReconstructsIt]==] [==[DijkstraTest.ReportsUnreachableTarget]==] [==[DijkstraTest.BidirectionalMatchesOneToAllOnRandomDirectedGraphs]==] [==[AStarTest.FindsTheSameShortestDistanceAndPathCostAsDijkstra]==] [==[AStarTest.MatchesDijkstraOnRandomDirectedGeographicGraphs]==] [==[ContractionHierarchiesTest.MatchesDijkstraOnKnownDirectedGraph]==] [==[ContractionHierarchiesTest.HonorsAnExplicitContractionOrder]==] [==[ContractionHierarchiesTest.BrutalRandomAllPairsMatchDijkstraExactly]==] [==[QueryServerTest.ConcurrentRequestsMatchExpectedRoutes]==])

@@ -1,0 +1,101 @@
+{
+  "tests": 13,
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "GraphTest",
+      "tests": 2,
+      "testsuite": [
+        {
+          "name": "FinalizeProducesContiguousForwardAndReverseCsr",
+          "file": "\/home\/zoe\/addis-ch\/tests\/test_graph.cpp",
+          "line": 10
+        },
+        {
+          "name": "UndirectedConstructionStagesBothDirections",
+          "file": "\/home\/zoe\/addis-ch\/tests\/test_graph.cpp",
+          "line": 32
+        }
+      ]
+    },
+    {
+      "name": "DijkstraTest",
+      "tests": 3,
+      "testsuite": [
+        {
+          "name": "FindsKnownShortestPathAndReconstructsIt",
+          "file": "\/home\/zoe\/addis-ch\/tests\/test_dijkstra.cpp",
+          "line": 33
+        },
+        {
+          "name": "ReportsUnreachableTarget",
+          "file": "\/home\/zoe\/addis-ch\/tests\/test_dijkstra.cpp",
+          "line": 57
+        },
+        {
+          "name": "BidirectionalMatchesOneToAllOnRandomDirectedGraphs",
+          "file": "\/home\/zoe\/addis-ch\/tests\/test_dijkstra.cpp",
+          "line": 70
+        }
+      ]
+    },
+    {
+      "name": "AStarTest",
+      "tests": 2,
+      "testsuite": [
+        {
+          "name": "FindsTheSameShortestDistanceAndPathCostAsDijkstra",
+          "file": "\/home\/zoe\/addis-ch\/tests\/test_astar.cpp",
+          "line": 11
+        },
+        {
+          "name": "MatchesDijkstraOnRandomDirectedGeographicGraphs",
+          "file": "\/home\/zoe\/addis-ch\/tests\/test_astar.cpp",
+          "line": 29
+        }
+      ]
+    },
+    {
+      "name": "ContractionHierarchiesTest",
+      "tests": 5,
+      "testsuite": [
+        {
+          "name": "MatchesDijkstraOnKnownDirectedGraph",
+          "file": "\/home\/zoe\/addis-ch\/tests\/test_ch_correctness.cpp",
+          "line": 70
+        },
+        {
+          "name": "HonorsAnExplicitContractionOrder",
+          "file": "\/home\/zoe\/addis-ch\/tests\/test_ch_correctness.cpp",
+          "line": 89
+        },
+        {
+          "name": "HandlesDirectedPathologicalCases",
+          "file": "\/home\/zoe\/addis-ch\/tests\/test_ch_correctness.cpp",
+          "line": 104
+        },
+        {
+          "name": "BrutalRandomAllPairsMatchDijkstraExactly",
+          "file": "\/home\/zoe\/addis-ch\/tests\/test_ch_correctness.cpp",
+          "line": 128
+        },
+        {
+          "name": "RoadNetworkAudit",
+          "file": "\/home\/zoe\/addis-ch\/tests\/test_ch_correctness.cpp",
+          "line": 157
+        }
+      ]
+    },
+    {
+      "name": "QueryServerTest",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "ConcurrentRequestsMatchExpectedRoutes",
+          "file": "\/home\/zoe\/addis-ch\/tests\/test_query_server.cpp",
+          "line": 12
+        }
+      ]
+    }
+  ]
+}

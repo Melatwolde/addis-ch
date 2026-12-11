@@ -1,5 +1,5 @@
 {
-  "tests": 10,
+  "tests": 11,
   "name": "AllTests",
   "testsuites": [
     {
@@ -73,6 +73,17 @@
           "name": "BrutalRandomAllPairsMatchDijkstraExactly",
           "file": "\/home\/zoe\/addis-ch\/tests\/test_ch_correctness.cpp",
           "line": 48
+        }
+      ]
+    },
+    {
+      "name": "QueryServerTest",
+      "tests": 1,
+      "testsuite": [
+        {
+          "name": "ConcurrentRequestsMatchExpectedRoutes",
+          "file": "\/home\/zoe\/addis-ch\/tests\/test_query_server.cpp",
+          "line": 12
         }
       ]
     }

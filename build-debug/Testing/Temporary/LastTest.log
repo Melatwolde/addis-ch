@@ -1,10 +1,10 @@
-Start testing: Dec 11 02:26 EAT
+Start testing: Dec 11 02:37 EAT
 ----------------------------------------------------------
-1/10 Testing: GraphTest.FinalizeProducesContiguousForwardAndReverseCsr
-1/10 Test: GraphTest.FinalizeProducesContiguousForwardAndReverseCsr
+1/11 Testing: GraphTest.FinalizeProducesContiguousForwardAndReverseCsr
+1/11 Test: GraphTest.FinalizeProducesContiguousForwardAndReverseCsr
 Command: "/home/zoe/addis-ch/build-debug/addis_ch_tests" "--gtest_filter=GraphTest.FinalizeProducesContiguousForwardAndReverseCsr" "--gtest_also_run_disabled_tests"
 Directory: /home/zoe/addis-ch/build-debug
-"GraphTest.FinalizeProducesContiguousForwardAndReverseCsr" start time: Dec 11 02:26 EAT
+"GraphTest.FinalizeProducesContiguousForwardAndReverseCsr" start time: Dec 11 02:37 EAT
 Output:
 ----------------------------------------------------------
 Running main() from /home/zoe/addis-ch/build-debug/_deps/googletest-src/googletest/src/gtest_main.cc
@@ -20,18 +20,18 @@ Note: Google Test filter = GraphTest.FinalizeProducesContiguousForwardAndReverse
 [==========] 1 test from 1 test suite ran. (0 ms total)
 [  PASSED  ] 1 test.
 <end of output>
-Test time =   0.01 sec
+Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"GraphTest.FinalizeProducesContiguousForwardAndReverseCsr" end time: Dec 11 02:26 EAT
+"GraphTest.FinalizeProducesContiguousForwardAndReverseCsr" end time: Dec 11 02:37 EAT
 "GraphTest.FinalizeProducesContiguousForwardAndReverseCsr" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-2/10 Testing: GraphTest.UndirectedConstructionStagesBothDirections
-2/10 Test: GraphTest.UndirectedConstructionStagesBothDirections
+2/11 Testing: GraphTest.UndirectedConstructionStagesBothDirections
+2/11 Test: GraphTest.UndirectedConstructionStagesBothDirections
 Command: "/home/zoe/addis-ch/build-debug/addis_ch_tests" "--gtest_filter=GraphTest.UndirectedConstructionStagesBothDirections" "--gtest_also_run_disabled_tests"
 Directory: /home/zoe/addis-ch/build-debug
-"GraphTest.UndirectedConstructionStagesBothDirections" start time: Dec 11 02:26 EAT
+"GraphTest.UndirectedConstructionStagesBothDirections" start time: Dec 11 02:37 EAT
 Output:
 ----------------------------------------------------------
 Running main() from /home/zoe/addis-ch/build-debug/_deps/googletest-src/googletest/src/gtest_main.cc
@@ -47,18 +47,18 @@ Note: Google Test filter = GraphTest.UndirectedConstructionStagesBothDirections
 [==========] 1 test from 1 test suite ran. (0 ms total)
 [  PASSED  ] 1 test.
 <end of output>
-Test time =   0.01 sec
+Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"GraphTest.UndirectedConstructionStagesBothDirections" end time: Dec 11 02:26 EAT
+"GraphTest.UndirectedConstructionStagesBothDirections" end time: Dec 11 02:37 EAT
 "GraphTest.UndirectedConstructionStagesBothDirections" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-3/10 Testing: DijkstraTest.FindsKnownShortestPathAndReconstructsIt
-3/10 Test: DijkstraTest.FindsKnownShortestPathAndReconstructsIt
+3/11 Testing: DijkstraTest.FindsKnownShortestPathAndReconstructsIt
+3/11 Test: DijkstraTest.FindsKnownShortestPathAndReconstructsIt
 Command: "/home/zoe/addis-ch/build-debug/addis_ch_tests" "--gtest_filter=DijkstraTest.FindsKnownShortestPathAndReconstructsIt" "--gtest_also_run_disabled_tests"
 Directory: /home/zoe/addis-ch/build-debug
-"DijkstraTest.FindsKnownShortestPathAndReconstructsIt" start time: Dec 11 02:26 EAT
+"DijkstraTest.FindsKnownShortestPathAndReconstructsIt" start time: Dec 11 02:37 EAT
 Output:
 ----------------------------------------------------------
 Running main() from /home/zoe/addis-ch/build-debug/_deps/googletest-src/googletest/src/gtest_main.cc
@@ -74,18 +74,18 @@ Note: Google Test filter = DijkstraTest.FindsKnownShortestPathAndReconstructsIt
 [==========] 1 test from 1 test suite ran. (0 ms total)
 [  PASSED  ] 1 test.
 <end of output>
-Test time =   0.01 sec
+Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"DijkstraTest.FindsKnownShortestPathAndReconstructsIt" end time: Dec 11 02:26 EAT
+"DijkstraTest.FindsKnownShortestPathAndReconstructsIt" end time: Dec 11 02:37 EAT
 "DijkstraTest.FindsKnownShortestPathAndReconstructsIt" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-4/10 Testing: DijkstraTest.ReportsUnreachableTarget
-4/10 Test: DijkstraTest.ReportsUnreachableTarget
+4/11 Testing: DijkstraTest.ReportsUnreachableTarget
+4/11 Test: DijkstraTest.ReportsUnreachableTarget
 Command: "/home/zoe/addis-ch/build-debug/addis_ch_tests" "--gtest_filter=DijkstraTest.ReportsUnreachableTarget" "--gtest_also_run_disabled_tests"
 Directory: /home/zoe/addis-ch/build-debug
-"DijkstraTest.ReportsUnreachableTarget" start time: Dec 11 02:26 EAT
+"DijkstraTest.ReportsUnreachableTarget" start time: Dec 11 02:37 EAT
 Output:
 ----------------------------------------------------------
 Running main() from /home/zoe/addis-ch/build-debug/_deps/googletest-src/googletest/src/gtest_main.cc
@@ -104,15 +104,15 @@ Note: Google Test filter = DijkstraTest.ReportsUnreachableTarget
 Test time =   0.01 sec
 ----------------------------------------------------------
 Test Passed.
-"DijkstraTest.ReportsUnreachableTarget" end time: Dec 11 02:26 EAT
+"DijkstraTest.ReportsUnreachableTarget" end time: Dec 11 02:37 EAT
 "DijkstraTest.ReportsUnreachableTarget" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-5/10 Testing: DijkstraTest.BidirectionalMatchesOneToAllOnRandomDirectedGraphs
-5/10 Test: DijkstraTest.BidirectionalMatchesOneToAllOnRandomDirectedGraphs
+5/11 Testing: DijkstraTest.BidirectionalMatchesOneToAllOnRandomDirectedGraphs
+5/11 Test: DijkstraTest.BidirectionalMatchesOneToAllOnRandomDirectedGraphs
 Command: "/home/zoe/addis-ch/build-debug/addis_ch_tests" "--gtest_filter=DijkstraTest.BidirectionalMatchesOneToAllOnRandomDirectedGraphs" "--gtest_also_run_disabled_tests"
 Directory: /home/zoe/addis-ch/build-debug
-"DijkstraTest.BidirectionalMatchesOneToAllOnRandomDirectedGraphs" start time: Dec 11 02:26 EAT
+"DijkstraTest.BidirectionalMatchesOneToAllOnRandomDirectedGraphs" start time: Dec 11 02:37 EAT
 Output:
 ----------------------------------------------------------
 Running main() from /home/zoe/addis-ch/build-debug/_deps/googletest-src/googletest/src/gtest_main.cc
@@ -121,25 +121,25 @@ Note: Google Test filter = DijkstraTest.BidirectionalMatchesOneToAllOnRandomDire
 [----------] Global test environment set-up.
 [----------] 1 test from DijkstraTest
 [ RUN      ] DijkstraTest.BidirectionalMatchesOneToAllOnRandomDirectedGraphs
-[       OK ] DijkstraTest.BidirectionalMatchesOneToAllOnRandomDirectedGraphs (34 ms)
-[----------] 1 test from DijkstraTest (34 ms total)
+[       OK ] DijkstraTest.BidirectionalMatchesOneToAllOnRandomDirectedGraphs (15 ms)
+[----------] 1 test from DijkstraTest (15 ms total)
 
 [----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (34 ms total)
+[==========] 1 test from 1 test suite ran. (15 ms total)
 [  PASSED  ] 1 test.
 <end of output>
-Test time =   0.04 sec
+Test time =   0.02 sec
 ----------------------------------------------------------
 Test Passed.
-"DijkstraTest.BidirectionalMatchesOneToAllOnRandomDirectedGraphs" end time: Dec 11 02:26 EAT
+"DijkstraTest.BidirectionalMatchesOneToAllOnRandomDirectedGraphs" end time: Dec 11 02:37 EAT
 "DijkstraTest.BidirectionalMatchesOneToAllOnRandomDirectedGraphs" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-6/10 Testing: AStarTest.FindsTheSameShortestDistanceAndPathCostAsDijkstra
-6/10 Test: AStarTest.FindsTheSameShortestDistanceAndPathCostAsDijkstra
+6/11 Testing: AStarTest.FindsTheSameShortestDistanceAndPathCostAsDijkstra
+6/11 Test: AStarTest.FindsTheSameShortestDistanceAndPathCostAsDijkstra
 Command: "/home/zoe/addis-ch/build-debug/addis_ch_tests" "--gtest_filter=AStarTest.FindsTheSameShortestDistanceAndPathCostAsDijkstra" "--gtest_also_run_disabled_tests"
 Directory: /home/zoe/addis-ch/build-debug
-"AStarTest.FindsTheSameShortestDistanceAndPathCostAsDijkstra" start time: Dec 11 02:26 EAT
+"AStarTest.FindsTheSameShortestDistanceAndPathCostAsDijkstra" start time: Dec 11 02:37 EAT
 Output:
 ----------------------------------------------------------
 Running main() from /home/zoe/addis-ch/build-debug/_deps/googletest-src/googletest/src/gtest_main.cc
@@ -148,25 +148,25 @@ Note: Google Test filter = AStarTest.FindsTheSameShortestDistanceAndPathCostAsDi
 [----------] Global test environment set-up.
 [----------] 1 test from AStarTest
 [ RUN      ] AStarTest.FindsTheSameShortestDistanceAndPathCostAsDijkstra
-[       OK ] AStarTest.FindsTheSameShortestDistanceAndPathCostAsDijkstra (0 ms)
-[----------] 1 test from AStarTest (0 ms total)
+[       OK ] AStarTest.FindsTheSameShortestDistanceAndPathCostAsDijkstra (2 ms)
+[----------] 1 test from AStarTest (2 ms total)
 
 [----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (0 ms total)
+[==========] 1 test from 1 test suite ran. (2 ms total)
 [  PASSED  ] 1 test.
 <end of output>
 Test time =   0.01 sec
 ----------------------------------------------------------
 Test Passed.
-"AStarTest.FindsTheSameShortestDistanceAndPathCostAsDijkstra" end time: Dec 11 02:26 EAT
+"AStarTest.FindsTheSameShortestDistanceAndPathCostAsDijkstra" end time: Dec 11 02:37 EAT
 "AStarTest.FindsTheSameShortestDistanceAndPathCostAsDijkstra" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-7/10 Testing: AStarTest.MatchesDijkstraOnRandomDirectedGeographicGraphs
-7/10 Test: AStarTest.MatchesDijkstraOnRandomDirectedGeographicGraphs
+7/11 Testing: AStarTest.MatchesDijkstraOnRandomDirectedGeographicGraphs
+7/11 Test: AStarTest.MatchesDijkstraOnRandomDirectedGeographicGraphs
 Command: "/home/zoe/addis-ch/build-debug/addis_ch_tests" "--gtest_filter=AStarTest.MatchesDijkstraOnRandomDirectedGeographicGraphs" "--gtest_also_run_disabled_tests"
 Directory: /home/zoe/addis-ch/build-debug
-"AStarTest.MatchesDijkstraOnRandomDirectedGeographicGraphs" start time: Dec 11 02:26 EAT
+"AStarTest.MatchesDijkstraOnRandomDirectedGeographicGraphs" start time: Dec 11 02:37 EAT
 Output:
 ----------------------------------------------------------
 Running main() from /home/zoe/addis-ch/build-debug/_deps/googletest-src/googletest/src/gtest_main.cc
@@ -175,25 +175,25 @@ Note: Google Test filter = AStarTest.MatchesDijkstraOnRandomDirectedGeographicGr
 [----------] Global test environment set-up.
 [----------] 1 test from AStarTest
 [ RUN      ] AStarTest.MatchesDijkstraOnRandomDirectedGeographicGraphs
-[       OK ] AStarTest.MatchesDijkstraOnRandomDirectedGeographicGraphs (86 ms)
-[----------] 1 test from AStarTest (86 ms total)
+[       OK ] AStarTest.MatchesDijkstraOnRandomDirectedGeographicGraphs (40 ms)
+[----------] 1 test from AStarTest (40 ms total)
 
 [----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (86 ms total)
+[==========] 1 test from 1 test suite ran. (40 ms total)
 [  PASSED  ] 1 test.
 <end of output>
-Test time =   0.09 sec
+Test time =   0.04 sec
 ----------------------------------------------------------
 Test Passed.
-"AStarTest.MatchesDijkstraOnRandomDirectedGeographicGraphs" end time: Dec 11 02:26 EAT
+"AStarTest.MatchesDijkstraOnRandomDirectedGeographicGraphs" end time: Dec 11 02:37 EAT
 "AStarTest.MatchesDijkstraOnRandomDirectedGeographicGraphs" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-8/10 Testing: ContractionHierarchiesTest.MatchesDijkstraOnKnownDirectedGraph
-8/10 Test: ContractionHierarchiesTest.MatchesDijkstraOnKnownDirectedGraph
+8/11 Testing: ContractionHierarchiesTest.MatchesDijkstraOnKnownDirectedGraph
+8/11 Test: ContractionHierarchiesTest.MatchesDijkstraOnKnownDirectedGraph
 Command: "/home/zoe/addis-ch/build-debug/addis_ch_tests" "--gtest_filter=ContractionHierarchiesTest.MatchesDijkstraOnKnownDirectedGraph" "--gtest_also_run_disabled_tests"
 Directory: /home/zoe/addis-ch/build-debug
-"ContractionHierarchiesTest.MatchesDijkstraOnKnownDirectedGraph" start time: Dec 11 02:26 EAT
+"ContractionHierarchiesTest.MatchesDijkstraOnKnownDirectedGraph" start time: Dec 11 02:37 EAT
 Output:
 ----------------------------------------------------------
 Running main() from /home/zoe/addis-ch/build-debug/_deps/googletest-src/googletest/src/gtest_main.cc
@@ -212,15 +212,15 @@ Note: Google Test filter = ContractionHierarchiesTest.MatchesDijkstraOnKnownDire
 Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"ContractionHierarchiesTest.MatchesDijkstraOnKnownDirectedGraph" end time: Dec 11 02:26 EAT
+"ContractionHierarchiesTest.MatchesDijkstraOnKnownDirectedGraph" end time: Dec 11 02:37 EAT
 "ContractionHierarchiesTest.MatchesDijkstraOnKnownDirectedGraph" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-9/10 Testing: ContractionHierarchiesTest.HonorsAnExplicitContractionOrder
-9/10 Test: ContractionHierarchiesTest.HonorsAnExplicitContractionOrder
+9/11 Testing: ContractionHierarchiesTest.HonorsAnExplicitContractionOrder
+9/11 Test: ContractionHierarchiesTest.HonorsAnExplicitContractionOrder
 Command: "/home/zoe/addis-ch/build-debug/addis_ch_tests" "--gtest_filter=ContractionHierarchiesTest.HonorsAnExplicitContractionOrder" "--gtest_also_run_disabled_tests"
 Directory: /home/zoe/addis-ch/build-debug
-"ContractionHierarchiesTest.HonorsAnExplicitContractionOrder" start time: Dec 11 02:26 EAT
+"ContractionHierarchiesTest.HonorsAnExplicitContractionOrder" start time: Dec 11 02:37 EAT
 Output:
 ----------------------------------------------------------
 Running main() from /home/zoe/addis-ch/build-debug/_deps/googletest-src/googletest/src/gtest_main.cc
@@ -236,18 +236,18 @@ Note: Google Test filter = ContractionHierarchiesTest.HonorsAnExplicitContractio
 [==========] 1 test from 1 test suite ran. (0 ms total)
 [  PASSED  ] 1 test.
 <end of output>
-Test time =   0.01 sec
+Test time =   0.00 sec
 ----------------------------------------------------------
 Test Passed.
-"ContractionHierarchiesTest.HonorsAnExplicitContractionOrder" end time: Dec 11 02:26 EAT
+"ContractionHierarchiesTest.HonorsAnExplicitContractionOrder" end time: Dec 11 02:37 EAT
 "ContractionHierarchiesTest.HonorsAnExplicitContractionOrder" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-10/10 Testing: ContractionHierarchiesTest.BrutalRandomAllPairsMatchDijkstraExactly
-10/10 Test: ContractionHierarchiesTest.BrutalRandomAllPairsMatchDijkstraExactly
+10/11 Testing: ContractionHierarchiesTest.BrutalRandomAllPairsMatchDijkstraExactly
+10/11 Test: ContractionHierarchiesTest.BrutalRandomAllPairsMatchDijkstraExactly
 Command: "/home/zoe/addis-ch/build-debug/addis_ch_tests" "--gtest_filter=ContractionHierarchiesTest.BrutalRandomAllPairsMatchDijkstraExactly" "--gtest_also_run_disabled_tests"
 Directory: /home/zoe/addis-ch/build-debug
-"ContractionHierarchiesTest.BrutalRandomAllPairsMatchDijkstraExactly" start time: Dec 11 02:26 EAT
+"ContractionHierarchiesTest.BrutalRandomAllPairsMatchDijkstraExactly" start time: Dec 11 02:37 EAT
 Output:
 ----------------------------------------------------------
 Running main() from /home/zoe/addis-ch/build-debug/_deps/googletest-src/googletest/src/gtest_main.cc
@@ -256,18 +256,45 @@ Note: Google Test filter = ContractionHierarchiesTest.BrutalRandomAllPairsMatchD
 [----------] Global test environment set-up.
 [----------] 1 test from ContractionHierarchiesTest
 [ RUN      ] ContractionHierarchiesTest.BrutalRandomAllPairsMatchDijkstraExactly
-[       OK ] ContractionHierarchiesTest.BrutalRandomAllPairsMatchDijkstraExactly (131 ms)
-[----------] 1 test from ContractionHierarchiesTest (131 ms total)
+[       OK ] ContractionHierarchiesTest.BrutalRandomAllPairsMatchDijkstraExactly (34 ms)
+[----------] 1 test from ContractionHierarchiesTest (34 ms total)
 
 [----------] Global test environment tear-down
-[==========] 1 test from 1 test suite ran. (132 ms total)
+[==========] 1 test from 1 test suite ran. (34 ms total)
 [  PASSED  ] 1 test.
 <end of output>
-Test time =   0.14 sec
+Test time =   0.04 sec
 ----------------------------------------------------------
 Test Passed.
-"ContractionHierarchiesTest.BrutalRandomAllPairsMatchDijkstraExactly" end time: Dec 11 02:26 EAT
+"ContractionHierarchiesTest.BrutalRandomAllPairsMatchDijkstraExactly" end time: Dec 11 02:37 EAT
 "ContractionHierarchiesTest.BrutalRandomAllPairsMatchDijkstraExactly" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-End testing: Dec 11 02:26 EAT
+11/11 Testing: QueryServerTest.ConcurrentRequestsMatchExpectedRoutes
+11/11 Test: QueryServerTest.ConcurrentRequestsMatchExpectedRoutes
+Command: "/home/zoe/addis-ch/build-debug/addis_ch_tests" "--gtest_filter=QueryServerTest.ConcurrentRequestsMatchExpectedRoutes" "--gtest_also_run_disabled_tests"
+Directory: /home/zoe/addis-ch/build-debug
+"QueryServerTest.ConcurrentRequestsMatchExpectedRoutes" start time: Dec 11 02:37 EAT
+Output:
+----------------------------------------------------------
+Running main() from /home/zoe/addis-ch/build-debug/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = QueryServerTest.ConcurrentRequestsMatchExpectedRoutes
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from QueryServerTest
+[ RUN      ] QueryServerTest.ConcurrentRequestsMatchExpectedRoutes
+[       OK ] QueryServerTest.ConcurrentRequestsMatchExpectedRoutes (0 ms)
+[----------] 1 test from QueryServerTest (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"QueryServerTest.ConcurrentRequestsMatchExpectedRoutes" end time: Dec 11 02:37 EAT
+"QueryServerTest.ConcurrentRequestsMatchExpectedRoutes" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 11 02:37 EAT

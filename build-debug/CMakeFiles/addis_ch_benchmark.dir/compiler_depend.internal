@@ -4,6 +4,7 @@
 CMakeFiles/addis_ch_benchmark.dir/tools/generate_random_queries.cpp.o
  /home/zoe/addis-ch/tools/generate_random_queries.cpp
  /home/zoe/addis-ch/include/addis_ch/astar.hpp
+ /home/zoe/addis-ch/include/addis_ch/contraction_hierarchies.hpp
  /home/zoe/addis-ch/include/addis_ch/dijkstra.hpp
  /home/zoe/addis-ch/include/addis_ch/graph.hpp
  /home/zoe/addis-ch/include/addis_ch/osm_loader.hpp

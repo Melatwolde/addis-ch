@@ -9,6 +9,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/addis_ch.dir/src/graph.cpp.o.d"
   "CMakeFiles/addis_ch.dir/src/osm_loader.cpp.o"
   "CMakeFiles/addis_ch.dir/src/osm_loader.cpp.o.d"
+  "CMakeFiles/addis_ch.dir/src/query_server.cpp.o"
+  "CMakeFiles/addis_ch.dir/src/query_server.cpp.o.d"
   "libaddis_ch.a"
   "libaddis_ch.pdb"
 )

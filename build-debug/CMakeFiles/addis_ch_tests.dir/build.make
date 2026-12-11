@@ -128,12 +128,27 @@ CMakeFiles/addis_ch_tests.dir/tests/test_ch_correctness.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/addis_ch_tests.dir/tests/test_ch_correctness.cpp.s"
 	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/zoe/addis-ch/tests/test_ch_correctness.cpp -o CMakeFiles/addis_ch_tests.dir/tests/test_ch_correctness.cpp.s
 
+CMakeFiles/addis_ch_tests.dir/tests/test_query_server.cpp.o: CMakeFiles/addis_ch_tests.dir/flags.make
+CMakeFiles/addis_ch_tests.dir/tests/test_query_server.cpp.o: /home/zoe/addis-ch/tests/test_query_server.cpp
+CMakeFiles/addis_ch_tests.dir/tests/test_query_server.cpp.o: CMakeFiles/addis_ch_tests.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/zoe/addis-ch/build-debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/addis_ch_tests.dir/tests/test_query_server.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/addis_ch_tests.dir/tests/test_query_server.cpp.o -MF CMakeFiles/addis_ch_tests.dir/tests/test_query_server.cpp.o.d -o CMakeFiles/addis_ch_tests.dir/tests/test_query_server.cpp.o -c /home/zoe/addis-ch/tests/test_query_server.cpp
+
+CMakeFiles/addis_ch_tests.dir/tests/test_query_server.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/addis_ch_tests.dir/tests/test_query_server.cpp.i"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/zoe/addis-ch/tests/test_query_server.cpp > CMakeFiles/addis_ch_tests.dir/tests/test_query_server.cpp.i
+
+CMakeFiles/addis_ch_tests.dir/tests/test_query_server.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/addis_ch_tests.dir/tests/test_query_server.cpp.s"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/zoe/addis-ch/tests/test_query_server.cpp -o CMakeFiles/addis_ch_tests.dir/tests/test_query_server.cpp.s
+
 # Object files for target addis_ch_tests
 addis_ch_tests_OBJECTS = \
 "CMakeFiles/addis_ch_tests.dir/tests/test_graph.cpp.o" \
 "CMakeFiles/addis_ch_tests.dir/tests/test_dijkstra.cpp.o" \
 "CMakeFiles/addis_ch_tests.dir/tests/test_astar.cpp.o" \
-"CMakeFiles/addis_ch_tests.dir/tests/test_ch_correctness.cpp.o"
+"CMakeFiles/addis_ch_tests.dir/tests/test_ch_correctness.cpp.o" \
+"CMakeFiles/addis_ch_tests.dir/tests/test_query_server.cpp.o"
 
 # External object files for target addis_ch_tests
 addis_ch_tests_EXTERNAL_OBJECTS =
@@ -142,13 +157,14 @@ addis_ch_tests: CMakeFiles/addis_ch_tests.dir/tests/test_graph.cpp.o
 addis_ch_tests: CMakeFiles/addis_ch_tests.dir/tests/test_dijkstra.cpp.o
 addis_ch_tests: CMakeFiles/addis_ch_tests.dir/tests/test_astar.cpp.o
 addis_ch_tests: CMakeFiles/addis_ch_tests.dir/tests/test_ch_correctness.cpp.o
+addis_ch_tests: CMakeFiles/addis_ch_tests.dir/tests/test_query_server.cpp.o
 addis_ch_tests: CMakeFiles/addis_ch_tests.dir/build.make
 addis_ch_tests: CMakeFiles/addis_ch_tests.dir/compiler_depend.ts
 addis_ch_tests: libaddis_ch.a
 addis_ch_tests: lib/libgtest_main.a
 addis_ch_tests: lib/libgtest.a
 addis_ch_tests: CMakeFiles/addis_ch_tests.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/zoe/addis-ch/build-debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Linking CXX executable addis_ch_tests"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/zoe/addis-ch/build-debug/CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Linking CXX executable addis_ch_tests"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/addis_ch_tests.dir/link.txt --verbose=$(VERBOSE)
 	/usr/bin/cmake -P /home/zoe/addis-ch/build-debug/addis_ch_tests_e3b0c442_discovery.cmake -- 
 

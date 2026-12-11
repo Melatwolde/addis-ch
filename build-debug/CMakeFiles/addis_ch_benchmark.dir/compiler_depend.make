@@ -3,6 +3,7 @@
 
 CMakeFiles/addis_ch_benchmark.dir/tools/generate_random_queries.cpp.o: /home/zoe/addis-ch/tools/generate_random_queries.cpp \
   /home/zoe/addis-ch/include/addis_ch/astar.hpp \
+  /home/zoe/addis-ch/include/addis_ch/contraction_hierarchies.hpp \
   /home/zoe/addis-ch/include/addis_ch/dijkstra.hpp \
   /home/zoe/addis-ch/include/addis_ch/graph.hpp \
   /home/zoe/addis-ch/include/addis_ch/osm_loader.hpp \
@@ -481,12 +482,6 @@ CMakeFiles/addis_ch_benchmark.dir/tools/generate_random_queries.cpp.o:
 
 /usr/include/c++/16.2.0/bits/exception_defines.h:
 
-/usr/include/c++/16.2.0/bits/stl_iterator.h:
-
-/usr/include/x86_64-linux-gnu/bits/byteswap.h:
-
-/home/zoe/addis-ch/include/addis_ch/types.hpp:
-
 /usr/include/c++/16.2.0/bits/stl_function.h:
 
 /usr/include/x86_64-linux-gnu/bits/types/struct_timeval.h:
@@ -579,6 +574,8 @@ CMakeFiles/addis_ch_benchmark.dir/tools/generate_random_queries.cpp.o:
 
 /usr/include/c++/16.2.0/bits/stl_vector.h:
 
+/home/zoe/addis-ch/include/addis_ch/contraction_hierarchies.hpp:
+
 /usr/include/c++/16.2.0/iostream:
 
 /usr/include/c++/16.2.0/pstl/glue_numeric_defs.h:
@@ -605,27 +602,15 @@ CMakeFiles/addis_ch_benchmark.dir/tools/generate_random_queries.cpp.o:
 
 /usr/include/c++/16.2.0/algorithm:
 
-/usr/include/c++/16.2.0/bits/chrono.h:
+/usr/include/c++/16.2.0/bits/specfun.h:
 
-/usr/include/locale.h:
-
-/usr/include/x86_64-linux-gnu/asm/bitsperlong.h:
-
-/usr/include/c++/16.2.0/bits/unicode-data.h:
-
-/usr/include/errno.h:
-
-/usr/include/c++/16.2.0/bits/locale_facets.tcc:
-
-/usr/include/c++/16.2.0/bits/fs_path.h:
-
-/usr/include/c++/16.2.0/tr1/modified_bessel_func.tcc:
-
-/home/zoe/addis-ch/include/addis_ch/osm_loader.hpp:
+/usr/include/pthread.h:
 
 /usr/include/asm-generic/errno-base.h:
 
 /usr/include/c++/16.2.0/ext/string_conversions.h:
+
+/home/zoe/addis-ch/include/addis_ch/osm_loader.hpp:
 
 /usr/include/c++/16.2.0/bits/allocated_ptr.h:
 
@@ -640,6 +625,12 @@ CMakeFiles/addis_ch_benchmark.dir/tools/generate_random_queries.cpp.o:
 /usr/include/libintl.h:
 
 /usr/include/x86_64-linux-gnu/bits/endianness.h:
+
+/usr/include/x86_64-linux-gnu/bits/byteswap.h:
+
+/home/zoe/addis-ch/include/addis_ch/types.hpp:
+
+/usr/include/c++/16.2.0/bits/stl_iterator.h:
 
 /usr/include/c++/16.2.0/bits/uses_allocator_args.h:
 
@@ -673,9 +664,9 @@ CMakeFiles/addis_ch_benchmark.dir/tools/generate_random_queries.cpp.o:
 
 /usr/include/c++/16.2.0/bits/locale_classes.h:
 
-/usr/include/stdc-predef.h:
-
 /usr/include/c++/16.2.0/bits/locale_facets_nonio.h:
+
+/usr/include/stdc-predef.h:
 
 /usr/include/c++/16.2.0/bits/memoryfwd.h:
 
@@ -689,9 +680,21 @@ CMakeFiles/addis_ch_benchmark.dir/tools/generate_random_queries.cpp.o:
 
 /usr/include/c++/16.2.0/backward/binders.h:
 
-/usr/include/c++/16.2.0/bits/specfun.h:
+/usr/include/c++/16.2.0/bits/chrono.h:
 
-/usr/include/pthread.h:
+/usr/include/locale.h:
+
+/usr/include/x86_64-linux-gnu/asm/bitsperlong.h:
+
+/usr/include/c++/16.2.0/bits/unicode-data.h:
+
+/usr/include/errno.h:
+
+/usr/include/c++/16.2.0/bits/locale_facets.tcc:
+
+/usr/include/c++/16.2.0/bits/fs_path.h:
+
+/usr/include/c++/16.2.0/tr1/modified_bessel_func.tcc:
 
 /usr/include/c++/16.2.0/bits/basic_ios.h:
 
@@ -749,6 +752,14 @@ CMakeFiles/addis_ch_benchmark.dir/tools/generate_random_queries.cpp.o:
 
 /usr/include/c++/16.2.0/bits/charconv.h:
 
+/usr/include/wctype.h:
+
+/usr/include/c++/16.2.0/bits/allocator.h:
+
+/usr/include/c++/16.2.0/bits/functional_hash.h:
+
+/usr/include/sched.h:
+
 /usr/lib/x86_64-linux-gnu/libgcc_s.so:
 
 /usr/include/c++/16.2.0/bits/locale_conv.h:
@@ -768,14 +779,6 @@ CMakeFiles/addis_ch_benchmark.dir/tools/generate_random_queries.cpp.o:
 /usr/include/c++/16.2.0/bits/fs_fwd.h:
 
 /usr/include/c++/16.2.0/bits/istream.tcc:
-
-/usr/include/wctype.h:
-
-/usr/include/c++/16.2.0/bits/allocator.h:
-
-/usr/include/sched.h:
-
-/usr/include/c++/16.2.0/bits/functional_hash.h:
 
 /usr/include/c++/16.2.0/bits/shared_ptr.h:
 

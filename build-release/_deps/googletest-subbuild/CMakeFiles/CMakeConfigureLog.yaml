@@ -1,0 +1,76 @@
+
+---
+events:
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake-4.4/Modules/CMakeDetermineSystem.cmake:12 (find_program)"
+      - "CMakeLists.txt:16 (project)"
+    mode: "program"
+    variable: "CMAKE_UNAME"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "uname"
+    candidate_directories:
+      - "/home/zoe/.development/flutter/bin/"
+      - "/home/zoe/.local/share/pnpm/"
+      - "/home/zoe/.sdkman/candidates/springboot/current/bin/"
+      - "/home/zoe/.sdkman/candidates/java/current/bin/"
+      - "/home/zoe/.nvm/versions/node/v22.23.2/bin/"
+      - "/home/zoe/.local/bin/"
+      - "/home/zoe/bin/"
+      - "/app/bin/"
+      - "/usr/bin/"
+      - "/home/zoe/.var/app/com.visualstudio.code/data/node_modules/bin/"
+      - "/app/extra/vscode/resources/app/node_modules.asar.unpacked/@vscode/ripgrep-universal/bin/linux-x64/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/app/extra/vscode/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/ripgrep/bin/linux-x64/"
+    searched_directories:
+      - "/home/zoe/.development/flutter/bin/uname"
+      - "/home/zoe/.local/share/pnpm/uname"
+      - "/home/zoe/.sdkman/candidates/springboot/current/bin/uname"
+      - "/home/zoe/.sdkman/candidates/java/current/bin/uname"
+      - "/home/zoe/.nvm/versions/node/v22.23.2/bin/uname"
+      - "/home/zoe/.local/bin/uname"
+      - "/home/zoe/bin/uname"
+      - "/app/bin/uname"
+    found: "/usr/bin/uname"
+    search_context:
+      ENV{PATH}:
+        - "/home/zoe/.development/flutter/bin"
+        - "/home/zoe/.local/share/pnpm"
+        - "/home/zoe/.sdkman/candidates/springboot/current/bin"
+        - "/home/zoe/.sdkman/candidates/java/current/bin"
+        - "/home/zoe/.nvm/versions/node/v22.23.2/bin"
+        - "/home/zoe/.local/bin"
+        - "/home/zoe/bin"
+        - "/app/bin"
+        - "/usr/bin"
+        - "/home/zoe/.var/app/com.visualstudio.code/data/node_modules/bin"
+        - "/app/extra/vscode/resources/app/node_modules.asar.unpacked/@vscode/ripgrep-universal/bin/linux-x64"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/sbin"
+        - "/bin"
+        - "/app/extra/vscode/resources/app/node_modules.asar.unpacked/@microsoft/copilot-sdk-linux-x64/ripgrep/bin/linux-x64"
+  -
+    kind: "message-v1"
+    backtrace:
+      - "/usr/share/cmake-4.4/Modules/CMakeDetermineSystem.cmake:218 (message)"
+      - "CMakeLists.txt:16 (project)"
+    message: |
+      The system is: Linux - 7.3.6-100.fc43.x86_64 - x86_64
+...

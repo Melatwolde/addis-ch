@@ -746,6 +746,30 @@ src/osm_loader.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/addis_ch.dir/build.make CMakeFiles/addis_ch.dir/src/osm_loader.cpp.s
 .PHONY : src/osm_loader.cpp.s
 
+src/query_server.o: src/query_server.cpp.o
+.PHONY : src/query_server.o
+
+# target to build an object file
+src/query_server.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/addis_ch.dir/build.make CMakeFiles/addis_ch.dir/src/query_server.cpp.o
+.PHONY : src/query_server.cpp.o
+
+src/query_server.i: src/query_server.cpp.i
+.PHONY : src/query_server.i
+
+# target to preprocess a source file
+src/query_server.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/addis_ch.dir/build.make CMakeFiles/addis_ch.dir/src/query_server.cpp.i
+.PHONY : src/query_server.cpp.i
+
+src/query_server.s: src/query_server.cpp.s
+.PHONY : src/query_server.s
+
+# target to generate assembly for a file
+src/query_server.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/addis_ch.dir/build.make CMakeFiles/addis_ch.dir/src/query_server.cpp.s
+.PHONY : src/query_server.cpp.s
+
 tests/test_astar.o: tests/test_astar.cpp.o
 .PHONY : tests/test_astar.o
 
@@ -842,6 +866,30 @@ tests/test_graph.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/addis_ch_tests.dir/build.make CMakeFiles/addis_ch_tests.dir/tests/test_graph.cpp.s
 .PHONY : tests/test_graph.cpp.s
 
+tests/test_query_server.o: tests/test_query_server.cpp.o
+.PHONY : tests/test_query_server.o
+
+# target to build an object file
+tests/test_query_server.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/addis_ch_tests.dir/build.make CMakeFiles/addis_ch_tests.dir/tests/test_query_server.cpp.o
+.PHONY : tests/test_query_server.cpp.o
+
+tests/test_query_server.i: tests/test_query_server.cpp.i
+.PHONY : tests/test_query_server.i
+
+# target to preprocess a source file
+tests/test_query_server.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/addis_ch_tests.dir/build.make CMakeFiles/addis_ch_tests.dir/tests/test_query_server.cpp.i
+.PHONY : tests/test_query_server.cpp.i
+
+tests/test_query_server.s: tests/test_query_server.cpp.s
+.PHONY : tests/test_query_server.s
+
+# target to generate assembly for a file
+tests/test_query_server.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/addis_ch_tests.dir/build.make CMakeFiles/addis_ch_tests.dir/tests/test_query_server.cpp.s
+.PHONY : tests/test_query_server.cpp.s
+
 tools/generate_random_queries.o: tools/generate_random_queries.cpp.o
 .PHONY : tools/generate_random_queries.o
 
@@ -929,6 +977,9 @@ help:
 	@echo "... src/osm_loader.o"
 	@echo "... src/osm_loader.i"
 	@echo "... src/osm_loader.s"
+	@echo "... src/query_server.o"
+	@echo "... src/query_server.i"
+	@echo "... src/query_server.s"
 	@echo "... tests/test_astar.o"
 	@echo "... tests/test_astar.i"
 	@echo "... tests/test_astar.s"
@@ -941,6 +992,9 @@ help:
 	@echo "... tests/test_graph.o"
 	@echo "... tests/test_graph.i"
 	@echo "... tests/test_graph.s"
+	@echo "... tests/test_query_server.o"
+	@echo "... tests/test_query_server.i"
+	@echo "... tests/test_query_server.s"
 	@echo "... tools/generate_random_queries.o"
 	@echo "... tools/generate_random_queries.i"
 	@echo "... tools/generate_random_queries.s"
