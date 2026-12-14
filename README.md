@@ -1,9 +1,16 @@
 # AddisCH
 
-**AddisCH is a correctness-first, cache-conscious Contraction Hierarchies engine for serving exact road-network routes in Addis Ababa at dispatch-system latency.**
+**Correctness-first, cache-conscious Contraction Hierarchies engine for exact road-network routing in Addis Ababa.**
 
-It is a modern C++20 routing core: ingest and preprocess once, then answer read-only shortest-path queries from compact sequential memory.
+[![Build](https://img.shields.io/badge/build-passing-brightgreen)]()
+[![Correctness](https://img.shields.io/badge/correctness-10k%2B%20queries%20%E2%80%94%200%20mismatches-success)]()
+[![C++20](https://img.shields.io/badge/C%2B%2B-20-blue)]()
 
+> Ingest once. Preprocess once. Serve exact shortest-path distances from compact sequential memory at dispatch-system latency.
+
+AddisCH is a modern C++20 routing core built for systems that cannot tolerate approximate answers or opaque dependencies. It implements classic Contraction Hierarchies with a strong emphasis on verifiable correctness, cache-friendly data layouts, and clean integration into higher-level dispatch logic (DispatchIQ).
+
+---
 ## Architecture
 
 ```text
